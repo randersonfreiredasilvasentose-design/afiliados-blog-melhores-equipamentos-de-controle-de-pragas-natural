@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Melhores Equipamentos de Controle de Pragas Natural como escolher Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Melhores Equipamentos de Controle de Pragas Natural como escolher Comum de um Profissional"
 pubDate: "2026-12-28"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-melhores-equipamentos-de-controle-de-praga.jpg"
+heroImage: "https://images.pexels.com/photos/35072795/pexels-photo-35072795.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "equipamentos profissionais"

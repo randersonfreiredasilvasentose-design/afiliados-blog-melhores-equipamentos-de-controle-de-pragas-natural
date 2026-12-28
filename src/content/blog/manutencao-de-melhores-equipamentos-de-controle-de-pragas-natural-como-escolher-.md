@@ -2,7 +2,7 @@
 title: "Manutenção de Melhores Equipamentos de Controle de Pragas Natural como escolher: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Melhores Equipamentos de Controle de Pragas Natural como escolher: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-28"
-heroImage: "/images/manutencao-de-melhores-equipamentos-de-controle-de-pragas-natural-como-escolher-.jpg"
+heroImage: "https://images.pexels.com/photos/4732346/pexels-photo-4732346.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle-pragas-natural"
   - "atratores-repelentes-baratas"

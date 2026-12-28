@@ -2,7 +2,7 @@
 title: "Iniciante em Melhores Equipamentos de Controle de Pragas Natural como escolher? Comece por Este Roteiro Simples"
 description: "Iniciante em Melhores Equipamentos de Controle de Pragas Natural como escolher? Comece por Este Roteiro Simples"
 pubDate: "2026-12-28"
-heroImage: "/images/iniciante-em-melhores-equipamentos-de-controle-de-pragas-natural-como-escolher-c.jpg"
+heroImage: "https://images.pexels.com/photos/35702443/pexels-photo-35702443.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas natural"
   - "equipamentos antipraga"

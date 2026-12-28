@@ -2,7 +2,7 @@
 title: "Prós e Contras de Melhores Equipamentos de Controle de Pragas Natural como escolher: A Verdade Sem Enrolação"
 description: "Prós e Contras de Melhores Equipamentos de Controle de Pragas Natural como escolher: A Verdade Sem Enrolação"
 pubDate: "2026-12-28"
-heroImage: "/images/pros-e-contras-de-melhores-equipamentos-de-controle-de-pragas-natural-como-escol.jpg"
+heroImage: "https://images.pexels.com/photos/4176548/pexels-photo-4176548.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle de Pragas"
   - "Equipamentos Naturais"

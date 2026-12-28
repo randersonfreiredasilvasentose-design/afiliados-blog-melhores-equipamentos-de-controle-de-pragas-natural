@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Melhores Equipamentos de Controle de Pragas Natural como escolher Sem Depender de Vendedor"
 description: "O Segredo para Acertar na Escolha de Melhores Equipamentos de Controle de Pragas Natural como escolher Sem Depender de Vendedor"
 pubDate: "2026-12-28"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-melhores-equipamentos-de-controle-de-pragas.jpg"
+heroImage: "https://images.pexels.com/photos/6050238/pexels-photo-6050238.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos de controlo biológico"

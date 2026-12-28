@@ -2,7 +2,7 @@
 title: "Batalha de Recursos: Melhores Equipamentos de Controle de Pragas Natural comparativos frente a frente"
 description: "Batalha de Recursos: Melhores Equipamentos de Controle de Pragas Natural comparativos frente a frente"
 pubDate: "2026-12-28"
-heroImage: "/images/batalha-de-recursos-melhores-equipamentos-de-controle-de-pragas-natural-comparat.jpg"
+heroImage: "https://images.pexels.com/photos/14710913/pexels-photo-14710913.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "equipamentos naturais"
   - "controle de pragas"

@@ -2,7 +2,7 @@
 title: "Tendências de Melhores Equipamentos de Controle de Pragas Natural como escolher em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Melhores Equipamentos de Controle de Pragas Natural como escolher em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-28"
-heroImage: "/images/tendencias-de-melhores-equipamentos-de-controle-de-pragas-natural-como-escolher-.jpg"
+heroImage: "https://images.pexels.com/photos/32681817/pexels-photo-32681817.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas natural"
   - "sustentabilidade"

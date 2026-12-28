@@ -2,7 +2,7 @@
 title: "Comparativo Direto: Melhores Equipamentos de Controle de Pragas Natural comparativos avaliados a fundo"
 description: "Comparativo Direto: Melhores Equipamentos de Controle de Pragas Natural comparativos avaliados a fundo"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-direto-melhores-equipamentos-de-controle-de-pragas-natural-comparati.jpg"
+heroImage: "https://images.pexels.com/photos/4732346/pexels-photo-4732346.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "equipamentos anti-praga"

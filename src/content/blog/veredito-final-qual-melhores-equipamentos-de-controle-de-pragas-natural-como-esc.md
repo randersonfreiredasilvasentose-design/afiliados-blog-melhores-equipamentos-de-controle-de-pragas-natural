@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual Melhores Equipamentos de Controle de Pragas Natural como escolher Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual Melhores Equipamentos de Controle de Pragas Natural como escolher Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-28"
-heroImage: "/images/veredito-final-qual-melhores-equipamentos-de-controle-de-pragas-natural-como-esc.jpg"
+heroImage: "https://images.pexels.com/photos/8915731/pexels-photo-8915731.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "equipamentos antipraga"

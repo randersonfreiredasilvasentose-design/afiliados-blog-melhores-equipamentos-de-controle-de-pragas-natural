@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 12 Opções de Melhores Equipamentos de Controle de Pragas Natural como escolher Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 12 Opções de Melhores Equipamentos de Controle de Pragas Natural como escolher Que Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-custo-beneficio-12-opcoes-de-melhores-equipamentos-de-controle-de-pragas.jpg"
+heroImage: "https://images.pexels.com/photos/6345502/pexels-photo-6345502.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "inseticida natural"

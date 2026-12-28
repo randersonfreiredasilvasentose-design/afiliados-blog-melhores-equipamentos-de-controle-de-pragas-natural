@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Melhores Equipamentos de Controle de Pragas Natural como escolher que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Melhores Equipamentos de Controle de Pragas Natural como escolher que Você Precisa Saber"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-melhores-equipamentos-de-controle-de-pragas-natural-como-.jpg"
+heroImage: "https://images.pexels.com/photos/29850217/pexels-photo-29850217.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle de Pragas"
   - "Equipamentos Naturais"

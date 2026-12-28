@@ -2,7 +2,7 @@
 title: "10 Recursos Indispensáveis que Todo Bom Melhores Equipamentos de Controle de Pragas Natural como escolher Precisa Ter"
 description: "10 Recursos Indispensáveis que Todo Bom Melhores Equipamentos de Controle de Pragas Natural como escolher Precisa Ter"
 pubDate: "2026-12-28"
-heroImage: "/images/10-recursos-indispensaveis-que-todo-bom-melhores-equipamentos-de-controle-de-pra.jpg"
+heroImage: "https://images.pexels.com/photos/4975361/pexels-photo-4975361.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "economia sustentável"
