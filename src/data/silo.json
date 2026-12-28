@@ -1,0 +1,66 @@
+{
+  "categories": [
+    {
+      "name": "Dispositivos Eletrônicos e Físicos",
+      "slug": "dispositivos-eletronicos-fisicos",
+      "description": "Descubra os melhores equipamentos tecnológicos e barreiras físicas para controle de pragas de forma 100% natural.",
+      "subcategories": [
+        {
+          "name": "Repelentes Ultrassônicos",
+          "slug": "repelentes-ultrassonicos",
+          "description": "Aparelhos ultrassônicos seguros para afastar insetos e roedores sem veneno.",
+          "articles": [
+            {
+              "title": "Melhores Equipamentos de Controle de Pragas Natural: O Guia Definitivo para Proteger sua Casa sem Químicos",
+              "slug": "guia-completo"
+            }
+          ]
+        },
+        {
+          "name": "Armadilhas Luminosas e Físicas",
+          "slug": "armadilhas-luminosas-fisicas",
+          "description": "Armadilhas ecológicas com luz LED e barreiras mecânicas para capturar pragas.",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "name": "Proteção para Jardim e Plantas",
+      "slug": "protecao-jardim-plantas",
+      "description": "Equipamentos e acessórios essenciais para manter o seu jardim livre de pragas naturalmente.",
+      "subcategories": [
+        {
+          "name": "Pulverizadores e Rorificadores",
+          "slug": "pulverizadores-e-borrifadores",
+          "description": "Ferramentas para aplicação de óleos essenciais e caldas naturais nas plantas.",
+          "articles": []
+        },
+        {
+          "name": "Coberturas e Telas de Proteção",
+          "slug": "coberturas-e-telas-de-protecao",
+          "description": "Barreiras físicas para proteger hortas e plantas contra insetos e pássaros.",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "name": "Controle Doméstico e Ambientes Internos",
+      "slug": "controle-domestico-ambientes-internos",
+      "description": "Soluções e equipamentos focados na proteção de cômodos internos contra invasores indesejados.",
+      "subcategories": [
+        {
+          "name": "Difusores de Óleos Essenciais",
+          "slug": "difusores-de-oleos-essenciais",
+          "description": "Difusores aromáticos para repelir insetos voadores usando aromaterapia.",
+          "articles": []
+        },
+        {
+          "name": "Vedadores e Telas Mosquiteiras",
+          "slug": "vedadores-e-telas-mosquiteiras",
+          "description": "Telas para janelas e vedações de portas para impedir a entrada de pragas.",
+          "articles": []
+        }
+      ]
+    }
+  ]
+}
