@@ -2,7 +2,7 @@
 title: "Será que os Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes Funcionam Mesmo?"
 description: "Será que os Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes Funcionam Mesmo?"
 pubDate: "2026-12-28"
-heroImage: "/images/sera-que-os-melhores-equipamentos-de-controle-de-pragas-natural-duvidas-frequent.jpg"
+heroImage: "https://images.pexels.com/photos/40716/colorado-potato-beetle-pest-beetle-potato-40716.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas natural"
   - "equipamentos naturais"

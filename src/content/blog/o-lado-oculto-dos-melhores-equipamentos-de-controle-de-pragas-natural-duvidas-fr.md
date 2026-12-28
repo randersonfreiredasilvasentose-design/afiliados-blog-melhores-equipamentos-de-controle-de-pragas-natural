@@ -2,7 +2,7 @@
 title: "O Lado Oculto dos Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes Revelado"
 description: "O Lado Oculto dos Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes Revelado"
 pubDate: "2026-12-28"
-heroImage: "/images/o-lado-oculto-dos-melhores-equipamentos-de-controle-de-pragas-natural-duvidas-fr.jpg"
+heroImage: "https://images.pexels.com/photos/4975345/pexels-photo-4975345.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamento de controle de pragas"

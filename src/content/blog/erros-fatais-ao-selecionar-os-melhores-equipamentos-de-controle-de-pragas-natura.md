@@ -2,7 +2,7 @@
 title: "Erros fatais ao selecionar os Melhores Equipamentos de Controle de Pragas Natural guia de compra para sua casa"
 description: "Evite erros comuns e escolha os melhores equipamentos de controle de pragas naturais para sua casa. Descubra o que procurar antes da compra."
 pubDate: "2026-12-28"
-heroImage: "/images/erros-fatais-ao-selecionar-os-melhores-equipamentos-de-controle-de-pragas-natura.jpg"
+heroImage: "https://images.pexels.com/photos/69221/pexels-photo-69221.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos antipraga"

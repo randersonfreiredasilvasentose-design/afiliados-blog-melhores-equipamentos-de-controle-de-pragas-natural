@@ -2,7 +2,7 @@
 title: "Passo a Passo Rápido para Entender Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 description: "Passo a Passo Rápido para Entender Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/passo-a-passo-rapido-para-entender-melhores-equipamentos-de-controle-de-pragas-n.jpg"
+heroImage: "https://images.pexels.com/photos/36813209/pexels-photo-36813209.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "equipamentos para controle de pragas"

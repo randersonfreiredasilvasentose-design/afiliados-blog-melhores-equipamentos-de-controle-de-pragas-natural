@@ -2,7 +2,7 @@
 title: "Estratégias Avançadas Aplicadas aos Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 description: "Estratégias Avançadas Aplicadas aos Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/estrategias-avancadas-aplicadas-aos-melhores-equipamentos-de-controle-de-pragas-.jpg"
+heroImage: "https://images.pexels.com/photos/4975345/pexels-photo-4975345.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural"
   - "pragas"

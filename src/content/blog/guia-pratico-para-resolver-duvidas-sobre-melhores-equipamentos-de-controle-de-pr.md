@@ -2,7 +2,7 @@
 title: "Guia Prático para Resolver Dúvidas Sobre Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 description: "Guia Prático para Resolver Dúvidas Sobre Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-pratico-para-resolver-duvidas-sobre-melhores-equipamentos-de-controle-de-pr.jpg"
+heroImage: "https://images.pexels.com/photos/11743792/pexels-photo-11743792.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "equipamentos de controle de pragas"

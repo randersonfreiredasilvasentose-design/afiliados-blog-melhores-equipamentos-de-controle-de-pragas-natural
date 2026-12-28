@@ -2,7 +2,7 @@
 title: "Manual Definitivo para Escolher Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 description: "Manual Definitivo para Escolher Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/manual-definitivo-para-escolher-melhores-equipamentos-de-controle-de-pragas-natu.jpg"
+heroImage: "https://images.pexels.com/photos/4176548/pexels-photo-4176548.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "equipamentos para baratas"

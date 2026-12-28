@@ -2,7 +2,7 @@
 title: "Comparativo Inédito: Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes em Foco"
 description: "Comparativo Inédito: Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes em Foco"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-inedito-melhores-equipamentos-de-controle-de-pragas-natural-duvidas-.jpg"
+heroImage: "https://images.pexels.com/photos/32391780/pexels-photo-32391780.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "alternativas químicas para controle de pragas"

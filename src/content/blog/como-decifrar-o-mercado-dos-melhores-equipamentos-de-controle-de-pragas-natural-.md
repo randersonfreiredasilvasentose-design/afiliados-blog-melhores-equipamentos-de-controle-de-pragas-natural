@@ -2,7 +2,7 @@
 title: "Como decifrar o mercado dos Melhores Equipamentos de Controle de Pragas Natural guia de compra sem cair em armadilhas"
 description: "Como decifrar o mercado dos Melhores Equipamentos de Controle de Pragas Natural guia de compra sem cair em armadilhas"
 pubDate: "2026-12-28"
-heroImage: "/images/como-decifrar-o-mercado-dos-melhores-equipamentos-de-controle-de-pragas-natural-.jpg"
+heroImage: "https://images.pexels.com/photos/14512575/pexels-photo-14512575.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "vaporizadores portáteis"

@@ -2,7 +2,7 @@
 title: "Melhores Equipamentos de Controle de Pragas Natural guia de compra: O que os especialistas ocultam de você"
 description: "Melhores Equipamentos de Controle de Pragas Natural guia de compra: O que os especialistas ocultam de você"
 pubDate: "2026-12-28"
-heroImage: "/images/melhores-equipamentos-de-controle-de-pragas-natural-guia-de-compra-o-que-os-espe.jpg"
+heroImage: "https://images.pexels.com/photos/32055757/pexels-photo-32055757.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos antipraga"

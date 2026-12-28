@@ -2,7 +2,7 @@
 title: "Bastidores Revelados: Os Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 description: "Bastidores Revelados: Os Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/bastidores-revelados-os-melhores-equipamentos-de-controle-de-pragas-natural-duvi.jpg"
+heroImage: "https://images.pexels.com/photos/31220429/pexels-photo-31220429.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "inseticida sem químicos"

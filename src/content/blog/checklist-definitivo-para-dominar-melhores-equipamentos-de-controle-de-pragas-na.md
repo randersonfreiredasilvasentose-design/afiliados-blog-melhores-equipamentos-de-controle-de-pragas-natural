@@ -2,7 +2,7 @@
 title: "Checklist Definitivo para Dominar Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 description: "Checklist Definitivo para Dominar Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/checklist-definitivo-para-dominar-melhores-equipamentos-de-controle-de-pragas-na.jpg"
+heroImage: "https://images.pexels.com/photos/69221/pexels-photo-69221.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "gestão ambiental"

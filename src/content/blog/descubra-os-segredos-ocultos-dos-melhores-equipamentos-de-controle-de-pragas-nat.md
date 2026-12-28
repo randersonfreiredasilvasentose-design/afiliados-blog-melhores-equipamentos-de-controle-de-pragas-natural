@@ -2,7 +2,7 @@
 title: "Descubra os Segredos Ocultos dos Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 description: "Descubra os Segredos Ocultos dos Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/descubra-os-segredos-ocultos-dos-melhores-equipamentos-de-controle-de-pragas-nat.jpg"
+heroImage: "https://images.pexels.com/photos/30300380/pexels-photo-30300380.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle Natural de Pragas"
   - "Equipamentos Ecológicos"

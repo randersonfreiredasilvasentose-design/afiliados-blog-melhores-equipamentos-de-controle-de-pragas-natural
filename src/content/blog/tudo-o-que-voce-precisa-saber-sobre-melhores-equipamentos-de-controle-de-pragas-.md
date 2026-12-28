@@ -2,7 +2,7 @@
 title: "Tudo o que Você Precisa Saber Sobre Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 description: "Tudo o que Você Precisa Saber Sobre Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/tudo-o-que-voce-precisa-saber-sobre-melhores-equipamentos-de-controle-de-pragas-.jpg"
+heroImage: "https://images.pexels.com/photos/4975361/pexels-photo-4975361.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "equipamentos biológicos"

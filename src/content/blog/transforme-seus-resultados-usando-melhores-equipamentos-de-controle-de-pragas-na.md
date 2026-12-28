@@ -2,7 +2,7 @@
 title: "Transforme Seus Resultados Usando Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 description: "Transforme Seus Resultados Usando Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/transforme-seus-resultados-usando-melhores-equipamentos-de-controle-de-pragas-na.jpg"
+heroImage: "https://images.pexels.com/photos/40716/colorado-potato-beetle-pest-beetle-potato-40716.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "equipamentos antipraga"

@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Absolutas Sobre Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 description: "Mitos e Verdades Absolutas Sobre Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-absolutas-sobre-melhores-equipamentos-de-controle-de-pragas-nat.jpg"
+heroImage: "https://images.pexels.com/photos/35062493/pexels-photo-35062493.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos naturais anti-praga"

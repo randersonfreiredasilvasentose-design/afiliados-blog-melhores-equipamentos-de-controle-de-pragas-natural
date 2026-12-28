@@ -2,7 +2,7 @@
 title: "Evite Este Erro Comum com Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 description: "Evite Este Erro Comum com Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/evite-este-erro-comum-com-melhores-equipamentos-de-controle-de-pragas-natural-du.jpg"
+heroImage: "https://images.pexels.com/photos/26861336/pexels-photo-26861336.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos anti-praga"

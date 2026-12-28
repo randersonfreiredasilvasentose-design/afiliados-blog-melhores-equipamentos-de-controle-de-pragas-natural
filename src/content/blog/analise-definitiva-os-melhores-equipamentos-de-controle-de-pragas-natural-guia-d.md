@@ -2,7 +2,7 @@
 title: "Análise definitiva: Os Melhores Equipamentos de Controle de Pragas Natural guia de compra valem o investimento?"
 description: "Descubra os melhores equipamentos de controle de pragas naturais e saiba se realmente valem o investimento. Análise completa com comparações e dicas para escolher a melhor opção."
 pubDate: "2026-12-28"
-heroImage: "/images/analise-definitiva-os-melhores-equipamentos-de-controle-de-pragas-natural-guia-d.jpg"
+heroImage: "https://images.pexels.com/photos/32681817/pexels-photo-32681817.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "armadilhas físicas"

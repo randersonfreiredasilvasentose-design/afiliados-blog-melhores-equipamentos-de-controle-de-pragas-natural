@@ -2,7 +2,7 @@
 title: "Por que todo mundo erra ao escolher os Melhores Equipamentos de Controle de Pragas Natural guia de compra"
 description: "Por que todo mundo erra ao escolher os Melhores Equipamentos de Controle de Pragas Natural guia de compra"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-todo-mundo-erra-ao-escolher-os-melhores-equipamentos-de-controle-de-prag.jpg"
+heroImage: "https://images.pexels.com/photos/36524997/pexels-photo-36524997.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle Natural de Pragas"
   - "Equipamentos Anti-Praga"
