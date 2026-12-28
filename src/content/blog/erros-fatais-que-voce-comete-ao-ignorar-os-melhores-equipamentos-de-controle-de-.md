@@ -2,7 +2,7 @@
 title: "Erros Fatais que Você Comete ao Ignorar os Melhores Equipamentos de Controle de Pragas Natural comparativos"
 description: "Erros Fatais que Você Comete ao Ignorar os Melhores Equipamentos de Controle de Pragas Natural comparativos"
 pubDate: "2026-12-28"
-heroImage: "/images/erros-fatais-que-voce-comete-ao-ignorar-os-melhores-equipamentos-de-controle-de-.jpg"
+heroImage: "https://images.pexels.com/photos/38670004/pexels-photo-38670004.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "equipamentos naturais"

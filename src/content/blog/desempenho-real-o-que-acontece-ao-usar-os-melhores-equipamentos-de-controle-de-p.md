@@ -2,7 +2,7 @@
 title: "Desempenho Real: O Que Acontece ao Usar os Melhores Equipamentos de Controle de Pragas Natural comparativos?"
 description: "Desempenho Real: O Que Acontece ao Usar os Melhores Equipamentos de Controle de Pragas Natural comparativos?"
 pubDate: "2026-12-28"
-heroImage: "/images/desempenho-real-o-que-acontece-ao-usar-os-melhores-equipamentos-de-controle-de-p.jpg"
+heroImage: "https://images.pexels.com/photos/34558051/pexels-photo-34558051.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle Natural Pragas"
   - "Trampas Adesivas"

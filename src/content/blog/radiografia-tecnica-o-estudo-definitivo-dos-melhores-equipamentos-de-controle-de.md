@@ -2,7 +2,7 @@
 title: "Radiografia Técnica: O Estudo Definitivo dos Melhores Equipamentos de Controle de Pragas Natural comparativos"
 description: "Radiografia Técnica: O Estudo Definitivo dos Melhores Equipamentos de Controle de Pragas Natural comparativos"
 pubDate: "2026-12-28"
-heroImage: "/images/radiografia-tecnica-o-estudo-definitivo-dos-melhores-equipamentos-de-controle-de.jpg"
+heroImage: "https://images.pexels.com/photos/6501863/pexels-photo-6501863.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos antipraga"

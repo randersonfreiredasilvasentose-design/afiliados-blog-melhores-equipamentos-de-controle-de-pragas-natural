@@ -2,7 +2,7 @@
 title: "Segredos de Especialistas para Extrair o Máximo dos Melhores Equipamentos de Controle de Pragas Natural comparativos"
 description: "Segredos de Especialistas para Extrair o Máximo dos Melhores Equipamentos de Controle de Pragas Natural comparativos"
 pubDate: "2026-12-28"
-heroImage: "/images/segredos-de-especialistas-para-extrair-o-maximo-dos-melhores-equipamentos-de-con.jpg"
+heroImage: "https://images.pexels.com/photos/32055757/pexels-photo-32055757.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "equipamentos de controle de pragas"

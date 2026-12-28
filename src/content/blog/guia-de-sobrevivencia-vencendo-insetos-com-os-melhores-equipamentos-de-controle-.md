@@ -2,7 +2,7 @@
 title: "Guia de Sobrevivência: Vencendo Insetos com os Melhores Equipamentos de Controle de Pragas Natural comparativos"
 description: "Guia de Sobrevivência: Vencendo Insetos com os Melhores Equipamentos de Controle de Pragas Natural comparativos"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-sobrevivencia-vencendo-insetos-com-os-melhores-equipamentos-de-controle-.jpg"
+heroImage: "https://images.pexels.com/photos/5151390/pexels-photo-5151390.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle de Pragas"
   - "Equipamentos Naturais"

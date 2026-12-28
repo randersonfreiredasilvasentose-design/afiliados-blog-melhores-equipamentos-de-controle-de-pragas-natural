@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Melhores Equipamentos de Controle de Pragas Natural problemas e soluções Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Melhores Equipamentos de Controle de Pragas Natural problemas e soluções Respondidas por Especialistas"
 pubDate: "2026-12-28"
-heroImage: "/images/perguntas-frequentes-sobre-melhores-equipamentos-de-controle-de-pragas-natural-p.jpg"
+heroImage: "https://images.pexels.com/photos/5428835/pexels-photo-5428835.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle-pragas-natural"
   - "armadilhas-uv"

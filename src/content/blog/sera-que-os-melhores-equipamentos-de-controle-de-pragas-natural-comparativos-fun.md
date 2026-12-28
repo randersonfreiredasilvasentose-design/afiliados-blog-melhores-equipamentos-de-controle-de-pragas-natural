@@ -2,7 +2,7 @@
 title: "Será Que os Melhores Equipamentos de Controle de Pragas Natural comparativos Funcionam na Prática? Testamos!"
 description: "Será Que os Melhores Equipamentos de Controle de Pragas Natural comparativos Funcionam na Prática? Testamos!"
 pubDate: "2026-12-28"
-heroImage: "/images/sera-que-os-melhores-equipamentos-de-controle-de-pragas-natural-comparativos-fun.jpg"
+heroImage: "https://images.pexels.com/photos/27738890/pexels-photo-27738890.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "produtos anti-pragas"

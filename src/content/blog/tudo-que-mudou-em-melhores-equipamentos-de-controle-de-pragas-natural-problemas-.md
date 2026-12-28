@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Melhores Equipamentos de Controle de Pragas Natural problemas e soluções Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Melhores Equipamentos de Controle de Pragas Natural problemas e soluções Nos Últimos Meses [2026]"
 pubDate: "2026-12-28"
-heroImage: "/images/tudo-que-mudou-em-melhores-equipamentos-de-controle-de-pragas-natural-problemas-.jpg"
+heroImage: "https://images.pexels.com/photos/11362662/pexels-photo-11362662.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "soluções naturais"

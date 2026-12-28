@@ -2,7 +2,7 @@
 title: "Pare de Perder Dinheiro Até Conhecer Estes Melhores Equipamentos de Controle de Pragas Natural comparativos"
 description: "Pare de Perder Dinheiro Até Conhecer Estes Melhores Equipamentos de Controle de Pragas Natural comparativos"
 pubDate: "2026-12-28"
-heroImage: "/images/pare-de-perder-dinheiro-ate-conhecer-estes-melhores-equipamentos-de-controle-de-.jpg"
+heroImage: "https://images.pexels.com/photos/27968372/pexels-photo-27968372.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos para controle de pragas"

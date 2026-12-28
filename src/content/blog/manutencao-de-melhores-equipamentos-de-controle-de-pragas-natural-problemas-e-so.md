@@ -2,7 +2,7 @@
 title: "Manutenção de Melhores Equipamentos de Controle de Pragas Natural problemas e soluções: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Melhores Equipamentos de Controle de Pragas Natural problemas e soluções: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-28"
-heroImage: "/images/manutencao-de-melhores-equipamentos-de-controle-de-pragas-natural-problemas-e-so.jpg"
+heroImage: "https://images.pexels.com/photos/33531820/pexels-photo-33531820.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "produtos naturais"
