@@ -2,7 +2,7 @@
 title: "Teste prático: Colocamos à prova os Melhores Equipamentos de Controle de Pragas Natural guia de compra"
 description: "Teste prático: Colocamos à prova os Melhores Equipamentos de Controle de Pragas Natural guia de compra"
 pubDate: "2026-12-28"
-heroImage: "/images/teste-pratico-colocamos-a-prova-os-melhores-equipamentos-de-controle-de-pragas-n.jpg"
+heroImage: "https://images.pexels.com/photos/34727450/pexels-photo-34727450.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "produtos naturais"

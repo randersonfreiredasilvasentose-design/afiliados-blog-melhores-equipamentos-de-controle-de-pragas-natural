@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 5 Destaques em Melhores Equipamentos de Controle de Pragas Natural erros comuns"
 description: "Ranking Atualizado: Top 5 Destaques em Melhores Equipamentos de Controle de Pragas Natural erros comuns"
 pubDate: "2026-12-28"
-heroImage: "/images/ranking-atualizado-top-5-destaques-em-melhores-equipamentos-de-controle-de-praga.jpg"
+heroImage: "https://images.pexels.com/photos/31967888/pexels-photo-31967888.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos anti-pragas"

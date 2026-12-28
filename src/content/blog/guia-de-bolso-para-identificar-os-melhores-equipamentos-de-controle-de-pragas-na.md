@@ -2,7 +2,7 @@
 title: "Guia de bolso para identificar os Melhores Equipamentos de Controle de Pragas Natural guia de compra de alto desempenho"
 description: "Guia de bolso para identificar os Melhores Equipamentos de Controle de Pragas Natural guia de compra de alto desempenho"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-bolso-para-identificar-os-melhores-equipamentos-de-controle-de-pragas-na.jpg"
+heroImage: "https://images.pexels.com/photos/27130398/pexels-photo-27130398.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ControleNaturalDePragas"
   - "EquipamentoControlePragas"

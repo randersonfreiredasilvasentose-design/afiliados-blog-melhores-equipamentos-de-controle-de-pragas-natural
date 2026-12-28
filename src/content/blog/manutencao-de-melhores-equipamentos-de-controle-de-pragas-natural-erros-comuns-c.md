@@ -2,7 +2,7 @@
 title: "Manutenção de Melhores Equipamentos de Controle de Pragas Natural erros comuns: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Melhores Equipamentos de Controle de Pragas Natural erros comuns: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-28"
-heroImage: "/images/manutencao-de-melhores-equipamentos-de-controle-de-pragas-natural-erros-comuns-c.jpg"
+heroImage: "https://images.pexels.com/photos/5163423/pexels-photo-5163423.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "manutenção de equipamentos"

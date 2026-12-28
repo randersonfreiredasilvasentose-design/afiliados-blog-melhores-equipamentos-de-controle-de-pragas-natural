@@ -2,7 +2,7 @@
 title: "Desmistificando o ranking dos Melhores Equipamentos de Controle de Pragas Natural guia de compra mais vendidos"
 description: "Descubra os melhores equipamentos para controle natural de pragas e entenda como escolher o melhor modelo para suas necessidades. Faça a diferença no combate às invasões com soluções sustentáveis."
 pubDate: "2026-12-28"
-heroImage: "/images/desmistificando-o-ranking-dos-melhores-equipamentos-de-controle-de-pragas-natura.jpg"
+heroImage: "https://images.pexels.com/photos/14710921/pexels-photo-14710921.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controlo natural de pragas"
   - "equipamentos antiparasitas"

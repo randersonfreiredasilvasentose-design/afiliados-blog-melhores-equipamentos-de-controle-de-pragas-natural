@@ -2,7 +2,7 @@
 title: "Comparativo brutal: Qual a melhor escolha entre os Melhores Equipamentos de Controle de Pragas Natural guia de compra?"
 description: "Comparativo brutal: Qual a melhor escolha entre os Melhores Equipamentos de Controle de Pragas Natural guia de compra?"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-brutal-qual-a-melhor-escolha-entre-os-melhores-equipamentos-de-contr.jpg"
+heroImage: "https://images.pexels.com/photos/4975345/pexels-photo-4975345.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle de Pragas Naturais"
   - "Equipamentos Antipraga"

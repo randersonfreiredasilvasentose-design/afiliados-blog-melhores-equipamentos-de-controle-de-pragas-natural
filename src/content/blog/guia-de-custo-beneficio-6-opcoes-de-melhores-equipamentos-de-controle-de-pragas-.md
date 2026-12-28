@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 6 Opções de Melhores Equipamentos de Controle de Pragas Natural erros comuns Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 6 Opções de Melhores Equipamentos de Controle de Pragas Natural erros comuns Que Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-custo-beneficio-6-opcoes-de-melhores-equipamentos-de-controle-de-pragas-.jpg"
+heroImage: "https://images.pexels.com/photos/37708958/pexels-photo-37708958.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "produtos sustentáveis contra insetos"

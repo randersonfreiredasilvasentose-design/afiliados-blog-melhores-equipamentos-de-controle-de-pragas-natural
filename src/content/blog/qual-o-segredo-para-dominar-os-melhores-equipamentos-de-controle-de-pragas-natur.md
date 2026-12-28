@@ -2,7 +2,7 @@
 title: "Qual o segredo para dominar os Melhores Equipamentos de Controle de Pragas Natural guia de compra este ano?"
 description: "Qual o segredo para dominar os Melhores Equipamentos de Controle de Pragas Natural guia de compra este ano?"
 pubDate: "2026-12-28"
-heroImage: "/images/qual-o-segredo-para-dominar-os-melhores-equipamentos-de-controle-de-pragas-natur.jpg"
+heroImage: "https://images.pexels.com/photos/26872245/pexels-photo-26872245.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "praga"
   - "controle natural"

@@ -2,7 +2,7 @@
 title: "Radiografia completa do segmento de Melhores Equipamentos de Controle de Pragas Natural guia de compra"
 description: "Radiografia completa do segmento de Melhores Equipamentos de Controle de Pragas Natural guia de compra"
 pubDate: "2026-12-28"
-heroImage: "/images/radiografia-completa-do-segmento-de-melhores-equipamentos-de-controle-de-pragas-.jpg"
+heroImage: "https://images.pexels.com/photos/39637376/pexels-photo-39637376.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas natural"
   - "melhor produto anti-praga"

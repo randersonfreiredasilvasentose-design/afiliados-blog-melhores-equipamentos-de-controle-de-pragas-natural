@@ -2,7 +2,7 @@
 title: "Estratégias avançadas para extração máxima dos Melhores Equipamentos de Controle de Pragas Natural guia de compra"
 description: "Estratégias avançadas para extração máxima dos Melhores Equipamentos de Controle de Pragas Natural guia de compra"
 pubDate: "2026-12-28"
-heroImage: "/images/estrategias-avancadas-para-extracao-maxima-dos-melhores-equipamentos-de-controle.jpg"
+heroImage: "https://images.pexels.com/photos/32593334/pexels-photo-32593334.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos antipraga"

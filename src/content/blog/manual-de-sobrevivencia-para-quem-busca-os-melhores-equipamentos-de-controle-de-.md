@@ -2,7 +2,7 @@
 title: "Manual de sobrevivência para quem busca os Melhores Equipamentos de Controle de Pragas Natural guia de compra"
 description: "Manual de sobrevivência para quem busca os Melhores Equipamentos de Controle de Pragas Natural guia de compra"
 pubDate: "2026-12-28"
-heroImage: "/images/manual-de-sobrevivencia-para-quem-busca-os-melhores-equipamentos-de-controle-de-.jpg"
+heroImage: "https://images.pexels.com/photos/4894608/pexels-photo-4894608.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controlar pragas naturalmente"
   - "equipamentos ecologicamente corretos para casa"

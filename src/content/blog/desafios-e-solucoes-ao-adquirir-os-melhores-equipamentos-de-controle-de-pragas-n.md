@@ -2,7 +2,7 @@
 title: "Desafios e soluções ao adquirir os Melhores Equipamentos de Controle de Pragas Natural guia de compra"
 description: "Desafios e soluções ao adquirir os Melhores Equipamentos de Controle de Pragas Natural guia de compra"
 pubDate: "2026-12-28"
-heroImage: "/images/desafios-e-solucoes-ao-adquirir-os-melhores-equipamentos-de-controle-de-pragas-n.jpg"
+heroImage: "https://images.pexels.com/photos/29836341/pexels-photo-29836341.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "equipamentos naturais"

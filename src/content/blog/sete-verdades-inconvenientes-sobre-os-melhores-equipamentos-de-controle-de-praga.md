@@ -2,7 +2,7 @@
 title: "Sete verdades inconvenientes sobre os Melhores Equipamentos de Controle de Pragas Natural guia de compra reveladas"
 description: "Sete verdades inconvenientes sobre os Melhores Equipamentos de Controle de Pragas Natural guia de compra reveladas"
 pubDate: "2026-12-28"
-heroImage: "/images/sete-verdades-inconvenientes-sobre-os-melhores-equipamentos-de-controle-de-praga.jpg"
+heroImage: "https://images.pexels.com/photos/16663260/pexels-photo-16663260.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controlador de pragas natural"
   - "repelente de insetos"

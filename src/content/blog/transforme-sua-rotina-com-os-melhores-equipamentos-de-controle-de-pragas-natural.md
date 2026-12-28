@@ -2,7 +2,7 @@
 title: "Transforme sua rotina com os Melhores Equipamentos de Controle de Pragas Natural guia de compra recomendados"
 description: "Transforme sua rotina com os Melhores Equipamentos de Controle de Pragas Natural guia de compra recomendados"
 pubDate: "2026-12-28"
-heroImage: "/images/transforme-sua-rotina-com-os-melhores-equipamentos-de-controle-de-pragas-natural.jpg"
+heroImage: "https://images.pexels.com/photos/4894608/pexels-photo-4894608.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "produtos ecologicamente corretos"

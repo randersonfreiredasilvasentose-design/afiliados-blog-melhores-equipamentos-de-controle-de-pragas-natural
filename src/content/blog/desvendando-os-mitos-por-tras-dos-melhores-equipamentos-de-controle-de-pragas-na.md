@@ -2,7 +2,7 @@
 title: "Desvendando os mitos por trás dos Melhores Equipamentos de Controle de Pragas Natural guia de compra modernos"
 description: "Desvendando os mitos por trás dos Melhores Equipamentos de Controle de Pragas Natural guia de compra modernos"
 pubDate: "2026-12-28"
-heroImage: "/images/desvendando-os-mitos-por-tras-dos-melhores-equipamentos-de-controle-de-pragas-na.jpg"
+heroImage: "https://images.pexels.com/photos/7217973/pexels-photo-7217973.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas natural"
   - "equipamentos ecologicamente corretos"

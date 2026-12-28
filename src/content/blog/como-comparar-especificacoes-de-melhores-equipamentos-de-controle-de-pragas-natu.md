@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Melhores Equipamentos de Controle de Pragas Natural erros comuns Sem Confusão"
 description: "Como Comparar Especificações de Melhores Equipamentos de Controle de Pragas Natural erros comuns Sem Confusão"
 pubDate: "2026-12-28"
-heroImage: "/images/como-comparar-especificacoes-de-melhores-equipamentos-de-controle-de-pragas-natu.jpg"
+heroImage: "https://images.pexels.com/photos/17818779/pexels-photo-17818779.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturalmente"
   - "equipamentos para controle de pragas"

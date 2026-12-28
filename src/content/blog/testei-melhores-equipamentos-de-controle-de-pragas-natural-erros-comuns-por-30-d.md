@@ -2,7 +2,7 @@
 title: "Testei Melhores Equipamentos de Controle de Pragas Natural erros comuns por 30 Dias: O Que Realmente Importa"
 description: "Testei Melhores Equipamentos de Controle de Pragas Natural erros comuns por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-28"
-heroImage: "/images/testei-melhores-equipamentos-de-controle-de-pragas-natural-erros-comuns-por-30-d.jpg"
+heroImage: "https://images.pexels.com/photos/17818779/pexels-photo-17818779.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle Natural Pragas"
   - "Equipamentos Controlador Pragas Naturais"

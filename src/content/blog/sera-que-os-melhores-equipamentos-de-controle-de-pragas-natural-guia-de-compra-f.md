@@ -2,7 +2,7 @@
 title: "Será que os Melhores Equipamentos de Controle de Pragas Natural guia de compra funcionam na prática?"
 description: "Será que os Melhores Equipamentos de Controle de Pragas Natural guia de compra funcionam na prática?"
 pubDate: "2026-12-28"
-heroImage: "/images/sera-que-os-melhores-equipamentos-de-controle-de-pragas-natural-guia-de-compra-f.jpg"
+heroImage: "https://images.pexels.com/photos/14710921/pexels-photo-14710921.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "equipamentos de controle de pragas"
