@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Melhores Equipamentos de Controle de Pragas Natural manutenção"
 description: "Sinais Claros de que Está na Hora de Trocar Seu Melhores Equipamentos de Controle de Pragas Natural manutenção"
 pubDate: "2026-12-28"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-melhores-equipamentos-de-control.jpg"
+heroImage: "https://images.pexels.com/photos/19789841/pexels-photo-19789841.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "equipamentos anti-pragas"

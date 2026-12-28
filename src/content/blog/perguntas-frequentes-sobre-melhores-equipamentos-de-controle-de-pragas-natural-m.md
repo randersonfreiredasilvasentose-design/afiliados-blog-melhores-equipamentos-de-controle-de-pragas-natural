@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Melhores Equipamentos de Controle de Pragas Natural manutenção Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Melhores Equipamentos de Controle de Pragas Natural manutenção Respondidas por Especialistas"
 pubDate: "2026-12-28"
-heroImage: "/images/perguntas-frequentes-sobre-melhores-equipamentos-de-controle-de-pragas-natural-m.jpg"
+heroImage: "https://images.pexels.com/photos/9246014/pexels-photo-9246014.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle de Pragas"
   - "Equipamentos para Pragas"

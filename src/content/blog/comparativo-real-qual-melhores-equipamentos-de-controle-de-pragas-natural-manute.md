@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Melhores Equipamentos de Controle de Pragas Natural manutenção Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Melhores Equipamentos de Controle de Pragas Natural manutenção Entrega Mais pelo Preço?"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-real-qual-melhores-equipamentos-de-controle-de-pragas-natural-manute.jpg"
+heroImage: "https://images.pexels.com/photos/4176541/pexels-photo-4176541.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "equipamentos para o ambiente residencial"

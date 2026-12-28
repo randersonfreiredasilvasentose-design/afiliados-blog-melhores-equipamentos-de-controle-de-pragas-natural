@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Melhores Equipamentos de Controle de Pragas Natural erros comuns Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Melhores Equipamentos de Controle de Pragas Natural erros comuns Bom e Barato Existe?"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-rapido-de-compra-melhores-equipamentos-de-controle-de-pragas-natural-erros-.jpg"
+heroImage: "https://images.pexels.com/photos/8459021/pexels-photo-8459021.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas natural"
   - "equipamentos de controle biológico"

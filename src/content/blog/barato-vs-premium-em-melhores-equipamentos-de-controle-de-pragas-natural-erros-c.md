@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Melhores Equipamentos de Controle de Pragas Natural erros comuns: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Melhores Equipamentos de Controle de Pragas Natural erros comuns: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-28"
-heroImage: "/images/barato-vs-premium-em-melhores-equipamentos-de-controle-de-pragas-natural-erros-c.jpg"
+heroImage: "https://images.pexels.com/photos/19357266/pexels-photo-19357266.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos para controle de pragas"

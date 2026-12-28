@@ -2,7 +2,7 @@
 title: "Como Escolher Melhores Equipamentos de Controle de Pragas Natural erros comuns Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Descubra como escolher os melhores equipamentos para controle de pragas sem cometer erros comuns. Passo a passo detalhado e prático."
 pubDate: "2026-12-28"
-heroImage: "/images/como-escolher-melhores-equipamentos-de-controle-de-pragas-natural-erros-comuns-s.jpg"
+heroImage: "https://images.pexels.com/photos/31020594/pexels-photo-31020594.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle Natural Pragas"
   - "Trampolins Elétricos"

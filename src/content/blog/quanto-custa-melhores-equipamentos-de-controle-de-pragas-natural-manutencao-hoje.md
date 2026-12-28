@@ -2,7 +2,7 @@
 title: "Quanto Custa Melhores Equipamentos de Controle de Pragas Natural manutenção Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Melhores Equipamentos de Controle de Pragas Natural manutenção Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-28"
-heroImage: "/images/quanto-custa-melhores-equipamentos-de-controle-de-pragas-natural-manutencao-hoje.jpg"
+heroImage: "https://images.pexels.com/photos/6482827/pexels-photo-6482827.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "praga natural controlador"
   - "equipamentos de controle de pragas baratos"

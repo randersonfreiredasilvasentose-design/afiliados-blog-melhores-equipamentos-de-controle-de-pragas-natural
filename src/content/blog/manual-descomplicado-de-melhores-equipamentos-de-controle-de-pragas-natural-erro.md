@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Melhores Equipamentos de Controle de Pragas Natural erros comuns para Quem Tem Pressa"
 description: "Manual Descomplicado de Melhores Equipamentos de Controle de Pragas Natural erros comuns para Quem Tem Pressa"
 pubDate: "2026-12-28"
-heroImage: "/images/manual-descomplicado-de-melhores-equipamentos-de-controle-de-pragas-natural-erro.jpg"
+heroImage: "https://images.pexels.com/photos/31388557/pexels-photo-31388557.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "equipamentos antipraga"

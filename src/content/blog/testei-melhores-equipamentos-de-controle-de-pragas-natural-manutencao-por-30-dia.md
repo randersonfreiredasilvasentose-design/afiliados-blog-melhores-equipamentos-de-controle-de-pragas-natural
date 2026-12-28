@@ -2,7 +2,7 @@
 title: "Testei Melhores Equipamentos de Controle de Pragas Natural manutenção por 30 Dias: O Que Realmente Importa"
 description: "Testei Melhores Equipamentos de Controle de Pragas Natural manutenção por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-28"
-heroImage: "/images/testei-melhores-equipamentos-de-controle-de-pragas-natural-manutencao-por-30-dia.jpg"
+heroImage: "https://images.pexels.com/photos/19789841/pexels-photo-19789841.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas natural"
   - "equipamentos antipraga"

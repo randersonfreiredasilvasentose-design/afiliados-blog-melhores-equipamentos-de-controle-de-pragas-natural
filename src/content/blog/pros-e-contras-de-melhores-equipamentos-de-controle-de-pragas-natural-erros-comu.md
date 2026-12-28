@@ -2,7 +2,7 @@
 title: "Prós e Contras de Melhores Equipamentos de Controle de Pragas Natural erros comuns: A Verdade Sem Enrolação"
 description: "Prós e Contras de Melhores Equipamentos de Controle de Pragas Natural erros comuns: A Verdade Sem Enrolação"
 pubDate: "2026-12-28"
-heroImage: "/images/pros-e-contras-de-melhores-equipamentos-de-controle-de-pragas-natural-erros-comu.jpg"
+heroImage: "https://images.pexels.com/photos/38471038/pexels-photo-38471038.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "spray neem"

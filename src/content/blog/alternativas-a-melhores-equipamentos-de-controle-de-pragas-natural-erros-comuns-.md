@@ -2,7 +2,7 @@
 title: "Alternativas a Melhores Equipamentos de Controle de Pragas Natural erros comuns: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Melhores Equipamentos de Controle de Pragas Natural erros comuns: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-28"
-heroImage: "/images/alternativas-a-melhores-equipamentos-de-controle-de-pragas-natural-erros-comuns-.jpg"
+heroImage: "https://images.pexels.com/photos/37708958/pexels-photo-37708958.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "economia no lar"
