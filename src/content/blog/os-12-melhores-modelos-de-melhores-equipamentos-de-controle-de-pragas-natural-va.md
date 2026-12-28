@@ -2,7 +2,7 @@
 title: "Os 12 Melhores Modelos de Melhores Equipamentos de Controle de Pragas Natural vale a pena com Ótimo Custo-Benefício"
 description: "Os 12 Melhores Modelos de Melhores Equipamentos de Controle de Pragas Natural vale a pena com Ótimo Custo-Benefício"
 pubDate: "2026-12-28"
-heroImage: "/images/os-12-melhores-modelos-de-melhores-equipamentos-de-controle-de-pragas-natural-va.jpg"
+heroImage: "https://images.pexels.com/photos/4732346/pexels-photo-4732346.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "equipamentos ecológicos"

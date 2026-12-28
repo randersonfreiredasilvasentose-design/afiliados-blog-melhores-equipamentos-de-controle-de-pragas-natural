@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Melhores Equipamentos de Controle de Pragas Natural melhores marcas Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Melhores Equipamentos de Controle de Pragas Natural melhores marcas Nos Últimos Meses [2026]"
 pubDate: "2026-12-28"
-heroImage: "/images/tudo-que-mudou-em-melhores-equipamentos-de-controle-de-pragas-natural-melhores-m.jpg"
+heroImage: "https://images.pexels.com/photos/35062497/pexels-photo-35062497.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos para gestão de pragas"

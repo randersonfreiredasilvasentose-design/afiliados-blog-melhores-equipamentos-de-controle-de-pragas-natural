@@ -2,7 +2,7 @@
 title: "5 Recursos Indispensáveis que Todo Bom Melhores Equipamentos de Controle de Pragas Natural vale a pena Precisa Ter"
 description: "5 Recursos Indispensáveis que Todo Bom Melhores Equipamentos de Controle de Pragas Natural vale a pena Precisa Ter"
 pubDate: "2026-12-28"
-heroImage: "/images/5-recursos-indispensaveis-que-todo-bom-melhores-equipamentos-de-controle-de-prag.jpg"
+heroImage: "https://images.pexels.com/photos/4894608/pexels-photo-4894608.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle Natural Pragas"
   - "Aspirador Antibactéria"

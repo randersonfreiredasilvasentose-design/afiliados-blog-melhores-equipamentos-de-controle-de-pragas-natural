@@ -2,7 +2,7 @@
 title: "Qual Marca de Melhores Equipamentos de Controle de Pragas Natural vale a pena Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Melhores Equipamentos de Controle de Pragas Natural vale a pena Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-28"
-heroImage: "/images/qual-marca-de-melhores-equipamentos-de-controle-de-pragas-natural-vale-a-pena-te.jpg"
+heroImage: "https://images.pexels.com/photos/32654462/pexels-photo-32654462.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos de biocontrole"

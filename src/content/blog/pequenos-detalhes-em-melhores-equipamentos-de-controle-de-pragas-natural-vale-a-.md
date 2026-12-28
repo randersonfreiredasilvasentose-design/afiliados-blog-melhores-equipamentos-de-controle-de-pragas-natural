@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Melhores Equipamentos de Controle de Pragas Natural vale a pena Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Melhores Equipamentos de Controle de Pragas Natural vale a pena Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-28"
-heroImage: "/images/pequenos-detalhes-em-melhores-equipamentos-de-controle-de-pragas-natural-vale-a-.jpg"
+heroImage: "https://images.pexels.com/photos/36878279/pexels-photo-36878279.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos antipragas naturais"

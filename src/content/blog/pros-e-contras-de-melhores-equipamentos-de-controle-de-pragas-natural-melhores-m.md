@@ -2,7 +2,7 @@
 title: "Prós e Contras de Melhores Equipamentos de Controle de Pragas Natural melhores marcas: A Verdade Sem Enrolação"
 description: "Prós e Contras de Melhores Equipamentos de Controle de Pragas Natural melhores marcas: A Verdade Sem Enrolação"
 pubDate: "2026-12-28"
-heroImage: "/images/pros-e-contras-de-melhores-equipamentos-de-controle-de-pragas-natural-melhores-m.jpg"
+heroImage: "https://images.pexels.com/photos/19238671/pexels-photo-19238671.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle Natural de Pragas"
   - "EcoGuard"

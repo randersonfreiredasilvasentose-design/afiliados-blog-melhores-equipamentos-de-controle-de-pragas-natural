@@ -2,7 +2,7 @@
 title: "Como Escolher Melhores Equipamentos de Controle de Pragas Natural melhores marcas Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Melhores Equipamentos de Controle de Pragas Natural melhores marcas Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-28"
-heroImage: "/images/como-escolher-melhores-equipamentos-de-controle-de-pragas-natural-melhores-marca.jpg"
+heroImage: "https://images.pexels.com/photos/4894608/pexels-photo-4894608.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas natural"
   - "equipamentos antipraga"

@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 4 Opções de Melhores Equipamentos de Controle de Pragas Natural vale a pena Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 4 Opções de Melhores Equipamentos de Controle de Pragas Natural vale a pena Que Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-custo-beneficio-4-opcoes-de-melhores-equipamentos-de-controle-de-pragas-.jpg"
+heroImage: "https://images.pexels.com/photos/9246014/pexels-photo-9246014.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "soluções ecológicas"

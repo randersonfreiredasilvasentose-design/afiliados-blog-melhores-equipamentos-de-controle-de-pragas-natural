@@ -2,7 +2,7 @@
 title: "Manutenção de Melhores Equipamentos de Controle de Pragas Natural vale a pena: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Melhores Equipamentos de Controle de Pragas Natural vale a pena: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-28"
-heroImage: "/images/manutencao-de-melhores-equipamentos-de-controle-de-pragas-natural-vale-a-pena-cu.jpg"
+heroImage: "https://images.pexels.com/photos/5163420/pexels-photo-5163420.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "manutenção de equipamentos naturais"

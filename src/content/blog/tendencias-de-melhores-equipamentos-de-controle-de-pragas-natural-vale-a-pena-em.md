@@ -2,7 +2,7 @@
 title: "Tendências de Melhores Equipamentos de Controle de Pragas Natural vale a pena em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Melhores Equipamentos de Controle de Pragas Natural vale a pena em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-28"
-heroImage: "/images/tendencias-de-melhores-equipamentos-de-controle-de-pragas-natural-vale-a-pena-em.jpg"
+heroImage: "https://images.pexels.com/photos/10806264/pexels-photo-10806264.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas natural"
   - "equipamentos de praga 2026"
