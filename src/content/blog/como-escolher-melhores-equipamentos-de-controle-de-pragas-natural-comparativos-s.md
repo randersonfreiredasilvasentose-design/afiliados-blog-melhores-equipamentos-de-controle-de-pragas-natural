@@ -2,7 +2,7 @@
 title: "Como escolher Melhores Equipamentos de Controle de Pragas Natural comparativos sem cair em ciladas"
 description: "Como escolher Melhores Equipamentos de Controle de Pragas Natural comparativos sem cair em ciladas"
 pubDate: "2026-12-28"
-heroImage: "/images/como-escolher-melhores-equipamentos-de-controle-de-pragas-natural-comparativos-s.jpg"
+heroImage: "https://images.pexels.com/photos/19294665/pexels-photo-19294665.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos antipraga naturais"

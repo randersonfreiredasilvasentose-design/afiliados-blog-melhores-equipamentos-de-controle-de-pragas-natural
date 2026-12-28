@@ -2,7 +2,7 @@
 title: "Estratégias Avançadas utilizando Melhores Equipamentos de Controle de Pragas Natural comparativos"
 description: "Estratégias Avançadas utilizando Melhores Equipamentos de Controle de Pragas Natural comparativos"
 pubDate: "2026-12-28"
-heroImage: "/images/estrategias-avancadas-utilizando-melhores-equipamentos-de-controle-de-pragas-nat.jpg"
+heroImage: "https://images.pexels.com/photos/7948004/pexels-photo-7948004.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "armadilha luminescente led x-trap 360º"

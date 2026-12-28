@@ -2,7 +2,7 @@
 title: "Testemunhos reais: O impacto dos Melhores Equipamentos de Controle de Pragas Natural comparativos na conversão"
 description: "Testemunhos reais: O impacto dos Melhores Equipamentos de Controle de Pragas Natural comparativos na conversão"
 pubDate: "2026-12-28"
-heroImage: "/images/testemunhos-reais-o-impacto-dos-melhores-equipamentos-de-controle-de-pragas-natu.jpg"
+heroImage: "https://images.pexels.com/photos/32369020/pexels-photo-32369020.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "opções sustentáveis para controle de pragas"

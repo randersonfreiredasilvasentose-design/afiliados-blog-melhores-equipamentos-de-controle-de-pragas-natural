@@ -2,7 +2,7 @@
 title: "Fatos Desconhecidos sobre os Melhores Equipamentos de Controle de Pragas Natural comparativos que você ignorava"
 description: "Fatos Desconhecidos sobre os Melhores Equipamentos de Controle de Pragas Natural comparativos que você ignorava"
 pubDate: "2026-12-28"
-heroImage: "/images/fatos-desconhecidos-sobre-os-melhores-equipamentos-de-controle-de-pragas-natural.jpg"
+heroImage: "https://images.pexels.com/photos/9246014/pexels-photo-9246014.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle Natural Pragas"
   - "Equipamentos Controle Pragas Naturais"

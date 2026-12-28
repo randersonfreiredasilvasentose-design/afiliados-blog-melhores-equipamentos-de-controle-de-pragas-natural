@@ -2,7 +2,7 @@
 title: "Análise crítica dos Melhores Equipamentos de Controle de Pragas Natural problemas e soluções para investidores verdes"
 description: "Análise crítica dos Melhores Equipamentos de Controle de Pragas Natural problemas e soluções para investidores verdes"
 pubDate: "2026-12-28"
-heroImage: "/images/analise-critica-dos-melhores-equipamentos-de-controle-de-pragas-natural-problema.jpg"
+heroImage: "https://images.pexels.com/photos/8369525/pexels-photo-8369525.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle Natural"
   - "Pragas"

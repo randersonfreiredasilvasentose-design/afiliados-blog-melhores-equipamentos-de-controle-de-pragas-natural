@@ -2,7 +2,7 @@
 title: "Panorama Atual: Onde encontrar os Melhores Equipamentos de Controle de Pragas Natural comparativos mais potentes"
 description: "Panorama Atual: Onde encontrar os Melhores Equipamentos de Controle de Pragas Natural comparativos mais potentes"
 pubDate: "2026-12-28"
-heroImage: "/images/panorama-atual-onde-encontrar-os-melhores-equipamentos-de-controle-de-pragas-nat.jpg"
+heroImage: "https://images.pexels.com/photos/16931726/pexels-photo-16931726.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos anti-pragas"

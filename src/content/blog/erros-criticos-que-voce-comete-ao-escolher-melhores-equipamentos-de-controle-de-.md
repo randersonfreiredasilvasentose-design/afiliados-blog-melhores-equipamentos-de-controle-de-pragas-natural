@@ -2,7 +2,7 @@
 title: "Erros Críticos que você comete ao escolher Melhores Equipamentos de Controle de Pragas Natural comparativos"
 description: "Erros Críticos que você comete ao escolher Melhores Equipamentos de Controle de Pragas Natural comparativos"
 pubDate: "2026-12-28"
-heroImage: "/images/erros-criticos-que-voce-comete-ao-escolher-melhores-equipamentos-de-controle-de-.jpg"
+heroImage: "https://images.pexels.com/photos/4975345/pexels-photo-4975345.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "equipamentos naturais"

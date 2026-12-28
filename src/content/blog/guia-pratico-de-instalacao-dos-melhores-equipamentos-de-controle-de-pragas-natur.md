@@ -2,7 +2,7 @@
 title: "Guia Prático de Instalação dos Melhores Equipamentos de Controle de Pragas Natural comparativos"
 description: "Guia Prático de Instalação dos Melhores Equipamentos de Controle de Pragas Natural comparativos"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-pratico-de-instalacao-dos-melhores-equipamentos-de-controle-de-pragas-natur.jpg"
+heroImage: "https://images.pexels.com/photos/6473968/pexels-photo-6473968.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
   - "pratico"

@@ -2,7 +2,7 @@
 title: "Por que os Melhores Equipamentos de Controle de Pragas Natural comparativos mudaram o mercado de infoprodutos?"
 description: "Por que os Melhores Equipamentos de Controle de Pragas Natural comparativos mudaram o mercado de infoprodutos?"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-os-melhores-equipamentos-de-controle-de-pragas-natural-comparativos-muda.jpg"
+heroImage: "https://images.pexels.com/photos/11022140/pexels-photo-11022140.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas natural"
   - "equipamentos anti-pragas"

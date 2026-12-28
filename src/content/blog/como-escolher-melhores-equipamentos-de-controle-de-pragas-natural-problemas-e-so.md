@@ -2,7 +2,7 @@
 title: "Como escolher Melhores Equipamentos de Controle de Pragas Natural problemas e soluções sem cair em armadilhas de marketing"
 description: "Como escolher Melhores Equipamentos de Controle de Pragas Natural problemas e soluções sem cair em armadilhas de marketing"
 pubDate: "2026-12-28"
-heroImage: "/images/como-escolher-melhores-equipamentos-de-controle-de-pragas-natural-problemas-e-so.jpg"
+heroImage: "https://images.pexels.com/photos/29836339/pexels-photo-29836339.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas natural"
   - "equipamentos anti-pragas"

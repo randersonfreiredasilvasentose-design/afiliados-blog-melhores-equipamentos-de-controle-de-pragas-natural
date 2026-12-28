@@ -2,7 +2,7 @@
 title: "Descubra Melhores Equipamentos de Controle de Pragas Natural problemas e soluções que funcionam na prática"
 description: "Descubra Melhores Equipamentos de Controle de Pragas Natural problemas e soluções que funcionam na prática"
 pubDate: "2026-12-28"
-heroImage: "/images/descubra-melhores-equipamentos-de-controle-de-pragas-natural-problemas-e-solucoe.jpg"
+heroImage: "https://images.pexels.com/photos/8915731/pexels-photo-8915731.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos biológicos para praga"

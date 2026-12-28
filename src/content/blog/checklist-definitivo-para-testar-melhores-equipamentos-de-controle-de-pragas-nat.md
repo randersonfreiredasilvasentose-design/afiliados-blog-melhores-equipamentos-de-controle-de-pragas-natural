@@ -2,7 +2,7 @@
 title: "Checklist Definitivo para testar Melhores Equipamentos de Controle de Pragas Natural comparativos sem erro"
 description: "Checklist Definitivo para testar Melhores Equipamentos de Controle de Pragas Natural comparativos sem erro"
 pubDate: "2026-12-28"
-heroImage: "/images/checklist-definitivo-para-testar-melhores-equipamentos-de-controle-de-pragas-nat.jpg"
+heroImage: "https://images.pexels.com/photos/38670003/pexels-photo-38670003.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "insectocon"

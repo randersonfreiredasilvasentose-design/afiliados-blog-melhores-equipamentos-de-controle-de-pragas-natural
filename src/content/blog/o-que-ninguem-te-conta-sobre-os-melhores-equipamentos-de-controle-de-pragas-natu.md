@@ -2,7 +2,7 @@
 title: "O que ninguém te conta sobre os Melhores Equipamentos de Controle de Pragas Natural comparativos no Brasil"
 description: "O que ninguém te conta sobre os Melhores Equipamentos de Controle de Pragas Natural comparativos no Brasil"
 pubDate: "2026-12-28"
-heroImage: "/images/o-que-ninguem-te-conta-sobre-os-melhores-equipamentos-de-controle-de-pragas-natu.jpg"
+heroImage: "https://images.pexels.com/photos/32654462/pexels-photo-32654462.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "equipamentos biológicos"

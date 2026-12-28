@@ -2,7 +2,7 @@
 title: "Desvendando a Verdade: Melhores Equipamentos de Controle de Pragas Natural comparativos funcionam mesmo?"
 description: "Desvendando a Verdade: Melhores Equipamentos de Controle de Pragas Natural comparativos funcionam mesmo?"
 pubDate: "2026-12-28"
-heroImage: "/images/desvendando-a-verdade-melhores-equipamentos-de-controle-de-pragas-natural-compar.jpg"
+heroImage: "https://images.pexels.com/photos/32681817/pexels-photo-32681817.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos naturais contra pragas"

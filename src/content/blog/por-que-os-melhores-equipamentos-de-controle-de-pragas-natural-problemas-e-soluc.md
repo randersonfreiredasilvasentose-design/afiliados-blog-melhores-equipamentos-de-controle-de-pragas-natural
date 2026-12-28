@@ -2,7 +2,7 @@
 title: "Por que os Melhores Equipamentos de Controle de Pragas Natural problemas e soluções falham na sua horta?"
 description: "Descubra por que os melhores equipamentos naturais para controle de pragas podem falhar na sua horta. Saiba como escolher o melhor e evitar problemas comuns."
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-os-melhores-equipamentos-de-controle-de-pragas-natural-problemas-e-soluc.jpg"
+heroImage: "https://images.pexels.com/photos/40716/colorado-potato-beetle-pest-beetle-potato-40716.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "jardim orgânico"

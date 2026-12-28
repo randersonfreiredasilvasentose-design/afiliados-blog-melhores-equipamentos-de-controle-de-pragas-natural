@@ -2,7 +2,7 @@
 title: "Erros fatais ao utilizar Melhores Equipamentos de Controle de Pragas Natural problemas e soluções em ambientes internos"
 description: "Erros fatais ao utilizar Melhores Equipamentos de Controle de Pragas Natural problemas e soluções em ambientes internos"
 pubDate: "2026-12-28"
-heroImage: "/images/erros-fatais-ao-utilizar-melhores-equipamentos-de-controle-de-pragas-natural-pro.jpg"
+heroImage: "https://images.pexels.com/photos/4176550/pexels-photo-4176550.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "equipamentos naturais"

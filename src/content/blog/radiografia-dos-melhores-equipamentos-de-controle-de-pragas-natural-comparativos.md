@@ -2,7 +2,7 @@
 title: "Radiografia dos Melhores Equipamentos de Controle de Pragas Natural comparativos: Vale o investimento?"
 description: "Radiografia dos Melhores Equipamentos de Controle de Pragas Natural comparativos: Vale o investimento?"
 pubDate: "2026-12-28"
-heroImage: "/images/radiografia-dos-melhores-equipamentos-de-controle-de-pragas-natural-comparativos.jpg"
+heroImage: "https://images.pexels.com/photos/6812457/pexels-photo-6812457.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle Natural Pragas"
   - "Equipamentos Biológicos"
