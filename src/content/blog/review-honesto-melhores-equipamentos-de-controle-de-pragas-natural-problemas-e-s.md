@@ -2,7 +2,7 @@
 title: "Review honesto: Melhores Equipamentos de Controle de Pragas Natural problemas e soluções valem o investimento em 2024?"
 description: "Review honesto: Melhores Equipamentos de Controle de Pragas Natural problemas e soluções valem o investimento em 2024?"
 pubDate: "2026-12-28"
-heroImage: "/images/review-honesto-melhores-equipamentos-de-controle-de-pragas-natural-problemas-e-s.jpg"
+heroImage: "https://images.pexels.com/photos/9246014/pexels-photo-9246014.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "armadilhas adesivas"

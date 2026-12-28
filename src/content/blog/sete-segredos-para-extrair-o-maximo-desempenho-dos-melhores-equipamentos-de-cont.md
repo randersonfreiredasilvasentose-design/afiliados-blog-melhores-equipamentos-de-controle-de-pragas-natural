@@ -2,7 +2,7 @@
 title: "Sete segredos para extrair o máximo desempenho dos Melhores Equipamentos de Controle de Pragas Natural problemas e soluções"
 description: "Sete segredos para extrair o máximo desempenho dos Melhores Equipamentos de Controle de Pragas Natural problemas e soluções"
 pubDate: "2026-12-28"
-heroImage: "/images/sete-segredos-para-extrair-o-maximo-desempenho-dos-melhores-equipamentos-de-cont.jpg"
+heroImage: "https://images.pexels.com/photos/31965951/pexels-photo-31965951.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "equipamentos de praga"

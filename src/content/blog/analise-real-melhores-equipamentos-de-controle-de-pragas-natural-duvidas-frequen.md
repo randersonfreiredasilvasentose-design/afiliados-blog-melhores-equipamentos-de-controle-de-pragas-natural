@@ -2,7 +2,7 @@
 title: "Análise Real: Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes Valem a Pena?"
 description: "Análise Real: Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes Valem a Pena?"
 pubDate: "2026-12-28"
-heroImage: "/images/analise-real-melhores-equipamentos-de-controle-de-pragas-natural-duvidas-frequen.jpg"
+heroImage: "https://images.pexels.com/photos/32654462/pexels-photo-32654462.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos anti-pragas"

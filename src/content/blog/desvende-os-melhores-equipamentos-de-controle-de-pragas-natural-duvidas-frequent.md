@@ -2,7 +2,7 @@
 title: "Desvende os Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes em Minutos"
 description: "Desvende os Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes em Minutos"
 pubDate: "2026-12-28"
-heroImage: "/images/desvende-os-melhores-equipamentos-de-controle-de-pragas-natural-duvidas-frequent.jpg"
+heroImage: "https://images.pexels.com/photos/38868448/pexels-photo-38868448.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "produtos naturais"

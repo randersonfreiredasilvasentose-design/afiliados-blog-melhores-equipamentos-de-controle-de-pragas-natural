@@ -2,7 +2,7 @@
 title: "Desvendando Melhores Equipamentos de Controle de Pragas Natural problemas e soluções através de testes de campo rigorosos"
 description: "Desvendando Melhores Equipamentos de Controle de Pragas Natural problemas e soluções através de testes de campo rigorosos"
 pubDate: "2026-12-28"
-heroImage: "/images/desvendando-melhores-equipamentos-de-controle-de-pragas-natural-problemas-e-solu.jpg"
+heroImage: "https://images.pexels.com/photos/4894608/pexels-photo-4894608.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "desvendando"
   - "melhores"

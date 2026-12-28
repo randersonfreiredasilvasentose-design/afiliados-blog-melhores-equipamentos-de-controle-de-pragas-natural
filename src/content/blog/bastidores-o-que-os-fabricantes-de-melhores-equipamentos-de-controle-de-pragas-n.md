@@ -2,7 +2,7 @@
 title: "Bastidores: O que os fabricantes de Melhores Equipamentos de Controle de Pragas Natural problemas e soluções não te contam"
 description: "Descubra os segredos que fabricantes não compartilham sobre equipamentos de controle de pragas naturais e tome a melhor decisão para sua necessidade."
 pubDate: "2026-12-28"
-heroImage: "/images/bastidores-o-que-os-fabricantes-de-melhores-equipamentos-de-controle-de-pragas-n.jpg"
+heroImage: "https://images.pexels.com/photos/7556771/pexels-photo-7556771.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "produtos naturais"

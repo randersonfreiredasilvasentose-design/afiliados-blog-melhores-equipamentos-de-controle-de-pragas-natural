@@ -2,7 +2,7 @@
 title: "Por que os Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes Mudam Tudo"
 description: "Saiba por que os melhores equipamentos de controle de pragas naturais são essenciais para manter sua casa livre de insetos e outros animais indesejados sem prejudicar o meio ambiente."
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-os-melhores-equipamentos-de-controle-de-pragas-natural-duvidas-frequente.jpg"
+heroImage: "https://images.pexels.com/photos/14710913/pexels-photo-14710913.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "ecologia doméstica"

@@ -2,7 +2,7 @@
 title: "Qual a Verdade Sobre os Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes?"
 description: "Qual a Verdade Sobre os Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes?"
 pubDate: "2026-12-28"
-heroImage: "/images/qual-a-verdade-sobre-os-melhores-equipamentos-de-controle-de-pragas-natural-duvi.jpg"
+heroImage: "https://images.pexels.com/photos/14512575/pexels-photo-14512575.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Equipamento Natural"
   - "Controle de Pragas"

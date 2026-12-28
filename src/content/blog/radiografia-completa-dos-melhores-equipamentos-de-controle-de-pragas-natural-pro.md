@@ -2,7 +2,7 @@
 title: "Radiografia completa dos Melhores Equipamentos de Controle de Pragas Natural problemas e soluções mais vendidos do mercado"
 description: "Radiografia completa dos Melhores Equipamentos de Controle de Pragas Natural problemas e soluções mais vendidos do mercado"
 pubDate: "2026-12-28"
-heroImage: "/images/radiografia-completa-dos-melhores-equipamentos-de-controle-de-pragas-natural-pro.jpg"
+heroImage: "https://images.pexels.com/photos/4226124/pexels-photo-4226124.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle_de_pragas_natural"
   - "saude_e_bem_estar"

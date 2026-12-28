@@ -2,7 +2,7 @@
 title: "Como Dominar os Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes Sem Errar"
 description: "Como Dominar os Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes Sem Errar"
 pubDate: "2026-12-28"
-heroImage: "/images/como-dominar-os-melhores-equipamentos-de-controle-de-pragas-natural-duvidas-freq.jpg"
+heroImage: "https://images.pexels.com/photos/10806264/pexels-photo-10806264.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos antipraga"

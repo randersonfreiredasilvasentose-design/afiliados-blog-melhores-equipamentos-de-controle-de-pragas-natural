@@ -2,7 +2,7 @@
 title: "Checklist imperdível antes de comprar Melhores Equipamentos de Controle de Pragas Natural problemas e soluções online"
 description: "Checklist imperdível antes de comprar Melhores Equipamentos de Controle de Pragas Natural problemas e soluções online"
 pubDate: "2026-12-28"
-heroImage: "/images/checklist-imperdivel-antes-de-comprar-melhores-equipamentos-de-controle-de-praga.jpg"
+heroImage: "https://images.pexels.com/photos/6345502/pexels-photo-6345502.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle Natural de Pragas"
   - "Equipamentos de Praga Control"

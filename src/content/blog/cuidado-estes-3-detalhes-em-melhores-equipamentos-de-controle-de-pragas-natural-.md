@@ -2,7 +2,7 @@
 title: "Cuidado! Estes 3 detalhes em Melhores Equipamentos de Controle de Pragas Natural problemas e soluções podem arruinar seu projeto"
 description: "Cuidado! Estes 3 detalhes em Melhores Equipamentos de Controle de Pragas Natural problemas e soluções podem arruinar seu projeto"
 pubDate: "2026-12-28"
-heroImage: "/images/cuidado-estes-3-detalhes-em-melhores-equipamentos-de-controle-de-pragas-natural-.jpg"
+heroImage: "https://images.pexels.com/photos/4975345/pexels-photo-4975345.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "produtos naturais"

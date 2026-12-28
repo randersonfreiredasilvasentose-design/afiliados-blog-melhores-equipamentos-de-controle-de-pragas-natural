@@ -2,7 +2,7 @@
 title: "Transforme sua rotina com o uso inteligente de Melhores Equipamentos de Controle de Pragas Natural problemas e soluções"
 description: "Transforme sua rotina com o uso inteligente de Melhores Equipamentos de Controle de Pragas Natural problemas e soluções"
 pubDate: "2026-12-28"
-heroImage: "/images/transforme-sua-rotina-com-o-uso-inteligente-de-melhores-equipamentos-de-controle.jpg"
+heroImage: "https://images.pexels.com/photos/32654457/pexels-photo-32654457.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle Natural Pragas"
   - "Equipamento Controle Pragas Naturais"

@@ -2,7 +2,7 @@
 title: "Encontre o match perfeito entre sua necessidade e os Melhores Equipamentos de Controle de Pragas Natural problemas e soluções"
 description: "Encontre o match perfeito entre sua necessidade e os Melhores Equipamentos de Controle de Pragas Natural problemas e soluções"
 pubDate: "2026-12-28"
-heroImage: "/images/encontre-o-match-perfeito-entre-sua-necessidade-e-os-melhores-equipamentos-de-co.jpg"
+heroImage: "https://images.pexels.com/photos/32055757/pexels-photo-32055757.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas natural"
   - "equipamentos para controle de pragas"

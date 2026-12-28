@@ -2,7 +2,7 @@
 title: "Qual o impacto real dos Melhores Equipamentos de Controle de Pragas Natural problemas e soluções na agricultura urbana?"
 description: "Qual o impacto real dos Melhores Equipamentos de Controle de Pragas Natural problemas e soluções na agricultura urbana?"
 pubDate: "2026-12-28"
-heroImage: "/images/qual-o-impacto-real-dos-melhores-equipamentos-de-controle-de-pragas-natural-prob.jpg"
+heroImage: "https://images.pexels.com/photos/32388412/pexels-photo-32388412.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Agricultura Urbana"
   - "Controle Natural Pragas"

@@ -2,7 +2,7 @@
 title: "Sete Erros Fatais ao Usar Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 description: "Sete Erros Fatais ao Usar Melhores Equipamentos de Controle de Pragas Natural dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/sete-erros-fatais-ao-usar-melhores-equipamentos-de-controle-de-pragas-natural-du.jpg"
+heroImage: "https://images.pexels.com/photos/36981393/pexels-photo-36981393.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos naturais para insetos"

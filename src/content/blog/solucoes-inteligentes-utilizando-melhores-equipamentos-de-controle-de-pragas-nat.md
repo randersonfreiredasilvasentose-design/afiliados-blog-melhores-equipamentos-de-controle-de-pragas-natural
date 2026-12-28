@@ -2,7 +2,7 @@
 title: "Soluções inteligentes utilizando Melhores Equipamentos de Controle de Pragas Natural problemas e soluções para propriedades rurais"
 description: "Soluções inteligentes utilizando Melhores Equipamentos de Controle de Pragas Natural problemas e soluções para propriedades rurais"
 pubDate: "2026-12-28"
-heroImage: "/images/solucoes-inteligentes-utilizando-melhores-equipamentos-de-controle-de-pragas-nat.jpg"
+heroImage: "https://images.pexels.com/photos/15522918/pexels-photo-15522918.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "equipamentos agrícolas"

@@ -2,7 +2,7 @@
 title: "Passo a passo para implementar Melhores Equipamentos de Controle de Pragas Natural problemas e soluções sem gastar muito"
 description: "Passo a passo para implementar Melhores Equipamentos de Controle de Pragas Natural problemas e soluções sem gastar muito"
 pubDate: "2026-12-28"
-heroImage: "/images/passo-a-passo-para-implementar-melhores-equipamentos-de-controle-de-pragas-natur.jpg"
+heroImage: "https://images.pexels.com/photos/11022140/pexels-photo-11022140.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural pragas"
   - "equipamentos anti-praga"
