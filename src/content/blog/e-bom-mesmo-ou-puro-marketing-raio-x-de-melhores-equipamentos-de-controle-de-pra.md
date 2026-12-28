@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Melhores Equipamentos de Controle de Pragas Natural"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Melhores Equipamentos de Controle de Pragas Natural"
 pubDate: "2026-12-28"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-melhores-equipamentos-de-controle-de-pra.jpg"
+heroImage: "https://images.pexels.com/photos/8201463/pexels-photo-8201463.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "equipamentos de praga natural"

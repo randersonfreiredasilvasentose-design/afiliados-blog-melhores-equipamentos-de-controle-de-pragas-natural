@@ -2,7 +2,7 @@
 title: "Alternativas a Melhores Equipamentos de Controle de Pragas Natural: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Melhores Equipamentos de Controle de Pragas Natural: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-28"
-heroImage: "/images/alternativas-a-melhores-equipamentos-de-controle-de-pragas-natural-opcoes-econom.jpg"
+heroImage: "https://images.pexels.com/photos/4894608/pexels-photo-4894608.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle de Pragas Naturais"
   - "Equipamentos para Controle de Pragas"

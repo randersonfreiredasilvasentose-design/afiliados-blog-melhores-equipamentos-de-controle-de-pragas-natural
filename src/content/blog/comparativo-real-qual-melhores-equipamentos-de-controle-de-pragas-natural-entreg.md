@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Melhores Equipamentos de Controle de Pragas Natural Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Melhores Equipamentos de Controle de Pragas Natural Entrega Mais pelo Preço?"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-real-qual-melhores-equipamentos-de-controle-de-pragas-natural-entreg.jpg"
+heroImage: "https://images.pexels.com/photos/19238671/pexels-photo-19238671.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "produtos para controle de pragas"

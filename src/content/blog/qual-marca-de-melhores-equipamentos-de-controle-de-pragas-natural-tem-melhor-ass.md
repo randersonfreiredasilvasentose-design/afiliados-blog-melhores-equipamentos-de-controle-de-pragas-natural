@@ -2,7 +2,7 @@
 title: "Qual Marca de Melhores Equipamentos de Controle de Pragas Natural Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Melhores Equipamentos de Controle de Pragas Natural Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-28"
-heroImage: "/images/qual-marca-de-melhores-equipamentos-de-controle-de-pragas-natural-tem-melhor-ass.jpg"
+heroImage: "https://images.pexels.com/photos/7717224/pexels-photo-7717224.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "assistência ao cliente"

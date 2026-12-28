@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Melhores Equipamentos de Controle de Pragas Natural na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Melhores Equipamentos de Controle de Pragas Natural na Prática — Veja o Veredito"
 pubDate: "2026-12-28"
-heroImage: "/images/review-completo-testamos-melhores-equipamentos-de-controle-de-pragas-natural-na-.jpg"
+heroImage: "https://images.pexels.com/photos/19238671/pexels-photo-19238671.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "soluções naturais"

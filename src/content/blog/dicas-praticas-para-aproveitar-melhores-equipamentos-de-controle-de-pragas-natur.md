@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Melhores Equipamentos de Controle de Pragas Natural por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Melhores Equipamentos de Controle de Pragas Natural por Muito Mais Tempo"
 pubDate: "2026-12-28"
-heroImage: "/images/dicas-praticas-para-aproveitar-melhores-equipamentos-de-controle-de-pragas-natur.jpg"
+heroImage: "https://images.pexels.com/photos/14512575/pexels-photo-14512575.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "armadilha luminosa uv"
   - "pulverizador ultrassônico"

@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Melhores Equipamentos de Controle de Pragas Natural em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Melhores Equipamentos de Controle de Pragas Natural em 2026? Análise Sincera"
 pubDate: "2026-12-28"
-heroImage: "/images/vale-a-pena-comprar-melhores-equipamentos-de-controle-de-pragas-natural-em-2026-.jpg"
+heroImage: "https://images.pexels.com/photos/4176548/pexels-photo-4176548.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos para controle de pragas"

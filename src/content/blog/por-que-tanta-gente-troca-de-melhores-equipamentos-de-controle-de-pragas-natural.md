@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Melhores Equipamentos de Controle de Pragas Natural Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Melhores Equipamentos de Controle de Pragas Natural Depois de Poucos Meses?"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-tanta-gente-troca-de-melhores-equipamentos-de-controle-de-pragas-natural.jpg"
+heroImage: "https://images.pexels.com/photos/32681817/pexels-photo-32681817.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "equipamentos ecológicos"

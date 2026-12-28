@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Melhores Equipamentos de Controle de Pragas Natural para Quem Tem Pressa"
 description: "Manual Descomplicado de Melhores Equipamentos de Controle de Pragas Natural para Quem Tem Pressa"
 pubDate: "2026-12-28"
-heroImage: "/images/manual-descomplicado-de-melhores-equipamentos-de-controle-de-pragas-natural-para.jpg"
+heroImage: "https://images.pexels.com/photos/4975345/pexels-photo-4975345.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas natural"
   - "eco-friendly"

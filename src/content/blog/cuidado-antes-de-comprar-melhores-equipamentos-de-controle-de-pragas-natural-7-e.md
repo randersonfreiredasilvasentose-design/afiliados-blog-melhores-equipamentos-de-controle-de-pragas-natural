@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Melhores Equipamentos de Controle de Pragas Natural: 7 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Melhores Equipamentos de Controle de Pragas Natural: 7 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-28"
-heroImage: "/images/cuidado-antes-de-comprar-melhores-equipamentos-de-controle-de-pragas-natural-7-e.jpg"
+heroImage: "https://images.pexels.com/photos/38670004/pexels-photo-38670004.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural de pragas"
   - "repelentes naturais"

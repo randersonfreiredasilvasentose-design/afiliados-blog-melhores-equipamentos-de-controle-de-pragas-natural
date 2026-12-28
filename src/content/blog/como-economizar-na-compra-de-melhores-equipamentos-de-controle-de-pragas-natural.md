@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Melhores Equipamentos de Controle de Pragas Natural Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Melhores Equipamentos de Controle de Pragas Natural Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-28"
-heroImage: "/images/como-economizar-na-compra-de-melhores-equipamentos-de-controle-de-pragas-natural.jpg"
+heroImage: "https://images.pexels.com/photos/3848193/pexels-photo-3848193.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle de Pragas Naturais"
   - "Economizar Dinheiro em Casa"
