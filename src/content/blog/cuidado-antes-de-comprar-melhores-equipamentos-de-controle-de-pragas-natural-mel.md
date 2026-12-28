@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Melhores Equipamentos de Controle de Pragas Natural melhores marcas: 10 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Melhores Equipamentos de Controle de Pragas Natural melhores marcas: 10 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-28"
-heroImage: "/images/cuidado-antes-de-comprar-melhores-equipamentos-de-controle-de-pragas-natural-mel.jpg"
+heroImage: "https://images.pexels.com/photos/40997835/pexels-photo-40997835.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "esparguetes elétricos"

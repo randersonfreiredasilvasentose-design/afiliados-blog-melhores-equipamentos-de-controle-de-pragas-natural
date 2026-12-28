@@ -2,7 +2,7 @@
 title: "Testei os Melhores Equipamentos de Controle de Pragas Natural comparativos e o Resultado Surpreendeu"
 description: "Testei os Melhores Equipamentos de Controle de Pragas Natural comparativos e o Resultado Surpreendeu"
 pubDate: "2026-12-28"
-heroImage: "/images/testei-os-melhores-equipamentos-de-controle-de-pragas-natural-comparativos-e-o-r.jpg"
+heroImage: "https://images.pexels.com/photos/4975345/pexels-photo-4975345.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas natural"
   - "armadilhas magnéticas"

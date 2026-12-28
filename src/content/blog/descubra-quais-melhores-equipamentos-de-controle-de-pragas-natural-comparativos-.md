@@ -2,7 +2,7 @@
 title: "Descubra Quais Melhores Equipamentos de Controle de Pragas Natural comparativos Valem Cada Centavo"
 description: "Descubra Quais Melhores Equipamentos de Controle de Pragas Natural comparativos Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/descubra-quais-melhores-equipamentos-de-controle-de-pragas-natural-comparativos-.jpg"
+heroImage: "https://images.pexels.com/photos/26861338/pexels-photo-26861338.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "equipamentos antipraga"

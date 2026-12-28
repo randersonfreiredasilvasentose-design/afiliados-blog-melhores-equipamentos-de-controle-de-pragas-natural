@@ -2,7 +2,7 @@
 title: "Comparativo Oculto: Os Melhores Equipamentos de Controle de Pragas Natural comparativos Revelados sem Censura"
 description: "Comparativo Oculto: Os Melhores Equipamentos de Controle de Pragas Natural comparativos Revelados sem Censura"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-oculto-os-melhores-equipamentos-de-controle-de-pragas-natural-compar.jpg"
+heroImage: "https://images.pexels.com/photos/32121024/pexels-photo-32121024.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "equipamentos naturais"

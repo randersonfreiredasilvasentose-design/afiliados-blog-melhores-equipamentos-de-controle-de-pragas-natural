@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Melhores Equipamentos de Controle de Pragas Natural melhores marcas para Quem Tem Pressa"
 description: "Descubra as melhores marcas e equipamentos naturais para controle eficaz de pragas em casa."
 pubDate: "2026-12-28"
-heroImage: "/images/manual-descomplicado-de-melhores-equipamentos-de-controle-de-pragas-natural-melh.jpg"
+heroImage: "https://images.pexels.com/photos/4975361/pexels-photo-4975361.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle Natural de Pragas"
   - "Produtos Naturais Anti-Praga"

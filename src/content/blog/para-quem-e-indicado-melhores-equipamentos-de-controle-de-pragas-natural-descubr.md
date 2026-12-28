@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Melhores Equipamentos de Controle de Pragas Natural? Descubra se Serve para Você"
 description: "Para Quem É Indicado Melhores Equipamentos de Controle de Pragas Natural? Descubra se Serve para Você"
 pubDate: "2026-12-28"
-heroImage: "/images/para-quem-e-indicado-melhores-equipamentos-de-controle-de-pragas-natural-descubr.jpg"
+heroImage: "https://images.pexels.com/photos/26872245/pexels-photo-26872245.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "equipamentos para controlar pragas"

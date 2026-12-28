@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Melhores Equipamentos de Controle de Pragas Natural como escolher Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Melhores Equipamentos de Controle de Pragas Natural como escolher Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-28"
-heroImage: "/images/pequenos-detalhes-em-melhores-equipamentos-de-controle-de-pragas-natural-como-es.jpg"
+heroImage: "https://images.pexels.com/photos/32961909/pexels-photo-32961909.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle natural das pragas"
   - "equipamentos anti-praga"

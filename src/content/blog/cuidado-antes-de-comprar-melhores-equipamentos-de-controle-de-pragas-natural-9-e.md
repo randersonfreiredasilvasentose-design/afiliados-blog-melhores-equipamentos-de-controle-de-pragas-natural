@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Melhores Equipamentos de Controle de Pragas Natural: 9 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Melhores Equipamentos de Controle de Pragas Natural: 9 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-28"
-heroImage: "/images/cuidado-antes-de-comprar-melhores-equipamentos-de-controle-de-pragas-natural-9-e.jpg"
+heroImage: "https://images.pexels.com/photos/19976827/pexels-photo-19976827.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas natural"
   - "equipamentos anti-praga"

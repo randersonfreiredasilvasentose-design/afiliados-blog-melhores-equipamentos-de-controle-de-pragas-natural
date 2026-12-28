@@ -2,7 +2,7 @@
 title: "Iniciante em Melhores Equipamentos de Controle de Pragas Natural? Comece por Este Roteiro Simples"
 description: "Iniciante em Melhores Equipamentos de Controle de Pragas Natural? Comece por Este Roteiro Simples"
 pubDate: "2026-12-28"
-heroImage: "/images/iniciante-em-melhores-equipamentos-de-controle-de-pragas-natural-comece-por-este.jpg"
+heroImage: "https://images.pexels.com/photos/31220429/pexels-photo-31220429.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle natural de pragas"
   - "Equipamentos de controle de pragas"

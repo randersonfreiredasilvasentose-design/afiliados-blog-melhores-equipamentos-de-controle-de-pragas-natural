@@ -2,7 +2,7 @@
 title: "Melhores Equipamentos de Controle de Pragas Natural comparativos: O Raio-X Definitivo para sua Horta"
 description: "Melhores Equipamentos de Controle de Pragas Natural comparativos: O Raio-X Definitivo para sua Horta"
 pubDate: "2026-12-28"
-heroImage: "/images/melhores-equipamentos-de-controle-de-pragas-natural-comparativos-o-raio-x-defini.jpg"
+heroImage: "https://images.pexels.com/photos/4894608/pexels-photo-4894608.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "equipamentos para jardinagem"

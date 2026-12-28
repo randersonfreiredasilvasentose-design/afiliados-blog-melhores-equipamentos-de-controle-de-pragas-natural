@@ -2,7 +2,7 @@
 title: "Por Que 90% das Pessoas Erram ao Escolher Melhores Equipamentos de Controle de Pragas Natural comparativos?"
 description: "Por Que 90% das Pessoas Erram ao Escolher Melhores Equipamentos de Controle de Pragas Natural comparativos?"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-90-das-pessoas-erram-ao-escolher-melhores-equipamentos-de-controle-de-pr.jpg"
+heroImage: "https://images.pexels.com/photos/4176549/pexels-photo-4176549.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas"
   - "métodos naturais"

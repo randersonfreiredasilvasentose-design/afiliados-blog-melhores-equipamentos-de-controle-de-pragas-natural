@@ -2,7 +2,7 @@
 title: "Como Selecionar os Melhores Equipamentos de Controle de Pragas Natural comparativos em Menos de 5 Minutos"
 description: "Como Selecionar os Melhores Equipamentos de Controle de Pragas Natural comparativos em Menos de 5 Minutos"
 pubDate: "2026-12-28"
-heroImage: "/images/como-selecionar-os-melhores-equipamentos-de-controle-de-pragas-natural-comparati.jpg"
+heroImage: "https://images.pexels.com/photos/5254058/pexels-photo-5254058.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Controle de Pragas"
   - "Produtos Naturais"

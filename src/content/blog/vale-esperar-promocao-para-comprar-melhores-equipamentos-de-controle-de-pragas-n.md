@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Melhores Equipamentos de Controle de Pragas Natural em 2026?"
 description: "Vale Esperar Promoção para Comprar Melhores Equipamentos de Controle de Pragas Natural em 2026?"
 pubDate: "2026-12-28"
-heroImage: "/images/vale-esperar-promocao-para-comprar-melhores-equipamentos-de-controle-de-pragas-n.jpg"
+heroImage: "https://images.pexels.com/photos/35702443/pexels-photo-35702443.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "controle de pragas naturais"
   - "sustentabilidade"
