@@ -7,6 +7,7 @@ tags:
   - "controle de pragas naturais"
   - "equipamentos antipraga"
   - "produtos ecologicamente corretos"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 ## Introdução

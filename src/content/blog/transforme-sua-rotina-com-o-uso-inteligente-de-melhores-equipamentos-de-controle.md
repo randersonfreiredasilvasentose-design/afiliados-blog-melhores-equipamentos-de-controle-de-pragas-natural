@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/32654457/pexels-photo-32654457.jpeg
 tags:
   - "Controle Natural Pragas"
   - "Equipamento Controle Pragas Naturais"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Transforme sua rotina com o uso inteligente de equipamentos de controle de pragas naturais

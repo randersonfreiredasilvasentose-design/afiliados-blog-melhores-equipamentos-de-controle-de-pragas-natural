@@ -7,6 +7,7 @@ tags:
   - "controle natural de pragas"
   - "ecologia doméstica"
   - "sustentabilidade residencial"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Transforme seus resultados aplicando os Melhores Equipamentos de Controle de Pragas Natural comparativos

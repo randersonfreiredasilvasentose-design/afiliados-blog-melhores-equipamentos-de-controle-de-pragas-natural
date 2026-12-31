@@ -7,6 +7,7 @@ tags:
   - "controle de pragas naturais"
   - "equipamentos antipraga"
   - "tratamento contra baratas"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Transformando Seus Resultados com Equipamentos de Controle de Pragas Naturais

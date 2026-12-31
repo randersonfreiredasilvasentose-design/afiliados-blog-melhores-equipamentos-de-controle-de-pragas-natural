@@ -7,6 +7,7 @@ tags:
   - "controle de pragas"
   - "equipamentos insetívorios"
   - "saúde do ambiente"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Melhorar o controle de pragas em sua propriedade não deve ser uma tarefa estressante. No entanto, com tantos produtos e opções disponíveis no mercado, escolher um equipamento eficaz pode parecer uma missão quase impossível. Afinal, você quer garantir que seu dinheiro está sendo bem empregado em algo que realmente funciona para combater pragas sem prejudicar a saúde do ambiente ao redor.

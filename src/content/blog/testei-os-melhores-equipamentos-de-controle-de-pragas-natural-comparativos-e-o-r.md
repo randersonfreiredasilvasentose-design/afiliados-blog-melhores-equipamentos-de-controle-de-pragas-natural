@@ -7,6 +7,7 @@ tags:
   - "controle de pragas natural"
   - "armadilhas magnéticas"
   - "sprays ecológicos"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Testando os Melhores Equipamentos de Controle de Pragas Natural: Encontre o Melhor Para Você e Seu Ambiente

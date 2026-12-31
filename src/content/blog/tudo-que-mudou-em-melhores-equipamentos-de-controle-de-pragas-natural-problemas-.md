@@ -7,6 +7,7 @@ tags:
   - "controle de pragas"
   - "soluções naturais"
   - "inseticidas ecológicos"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Melhorias e Inovações nas Soluções Naturais para Controle de Pragas em 2026
