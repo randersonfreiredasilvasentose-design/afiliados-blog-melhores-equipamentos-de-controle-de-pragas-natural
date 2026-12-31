@@ -7,6 +7,7 @@ tags:
   - "Controle de Pragas"
   - "Equipamentos Naturais"
   - "Produtos Ecológicos"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Com a chegada da primavera e verão no Brasil, muitos proprietários de residências se preocupam em proteger suas casas e áreas externas das infestações por insetos indesejáveis. O uso tradicional de produtos químicos para controle de pragas pode ser eficaz, mas também traz riscos à saúde humana e ao meio ambiente. Por isso, optar por soluções mais naturais é uma escolha cada vez mais comum entre os consumidores conscientes.

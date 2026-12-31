@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/4894608/pexels-photo-4894608.jpeg?a
 tags:
   - "controlar pragas naturalmente"
   - "equipamentos ecologicamente corretos para casa"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Descubra os segredos para escolher e usar os melhores equipamentos naturais de controle de pragas. Este guia completo ajuda você a proteger sua casa sem comprometer o meio ambiente.

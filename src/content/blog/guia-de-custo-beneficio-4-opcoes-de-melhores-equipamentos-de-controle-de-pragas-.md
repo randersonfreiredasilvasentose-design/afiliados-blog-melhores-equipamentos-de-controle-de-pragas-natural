@@ -7,6 +7,7 @@ tags:
   - "controle de pragas"
   - "soluções ecológicas"
   - "equipamentos antipraga"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Problemas com pragas podem ser desagradáveis e prejudicar seriamente o bem-estar de sua casa ou negócio. Se você está procurando uma solução eficiente para controle de pragas que também seja respeitosa ao meio ambiente, este guia foi feito especialmente para você. Aqui apresentamos quatro opções excepcionais que combinam qualidade e valor.

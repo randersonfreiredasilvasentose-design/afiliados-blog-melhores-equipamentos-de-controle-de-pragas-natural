@@ -7,6 +7,7 @@ tags:
   - "Controle Natural Pragas"
   - "Trampolins Elétricos"
   - "Trampolim Mecânico"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 ## Introdução

@@ -7,6 +7,7 @@ tags:
   - "controle de pragas naturais"
   - "equipamentos de praga"
   - "gestão ambiental"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Sete segredos para extrair o máximo desempenho dos Melhores Equipamentos de Controle de Pragas Naturais

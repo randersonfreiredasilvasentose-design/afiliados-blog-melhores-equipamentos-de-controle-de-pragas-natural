@@ -7,6 +7,7 @@ tags:
   - "desvendando"
   - "melhores"
   - "equipamentos"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Desvendando os Melhores Equipamentos de Controle de Pragas Natural Problemas e Soluções através de Testes de Campo Rigorosos

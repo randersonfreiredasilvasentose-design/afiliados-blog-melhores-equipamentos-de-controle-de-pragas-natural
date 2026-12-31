@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/32961909/pexels-photo-32961909.jpeg
 tags:
   - "controle natural das pragas"
   - "equipamentos anti-praga"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Pequenos Detalhes em Melhores Equipamentos de Controle de Pragas Natural que Fazem Toda a Diferença no Uso

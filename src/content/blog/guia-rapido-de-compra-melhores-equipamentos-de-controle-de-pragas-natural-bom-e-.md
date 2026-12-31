@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/37880548/pexels-photo-37880548.jpeg
 tags:
   - "controle de pragas naturais"
   - "produtos anti-pragas baratos"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Melhorar o ambiente doméstico e comercial livre de pragas é uma preocupação comum para muitos. No entanto, na busca por soluções eficazes, surge a dúvida sobre se realmente existe um equipamento econômico e natural que ofereça controle efetivo sem causar danos ao meio ambiente ou à saúde humana.

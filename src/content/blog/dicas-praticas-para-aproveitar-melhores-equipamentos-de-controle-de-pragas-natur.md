@@ -7,6 +7,7 @@ tags:
   - "armadilha luminosa uv"
   - "pulverizador ultrassônico"
   - "repelente eletrônico"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Dicas Práticas para Aproveitar Melhores Equipamentos de Controle de Pragas Natural por Muito Mais Tempo

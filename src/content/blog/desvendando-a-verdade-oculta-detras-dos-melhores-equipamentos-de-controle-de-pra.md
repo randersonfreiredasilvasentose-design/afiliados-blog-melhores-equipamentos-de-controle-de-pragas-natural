@@ -8,6 +8,7 @@ tags:
   - "produtos naturais"
   - "luz uv industrial"
   - "spray bioglan"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Desvendando a Verdade Oculta Detrás dos Melhores Equipamentos de Controle de Pragas Natural comparativos

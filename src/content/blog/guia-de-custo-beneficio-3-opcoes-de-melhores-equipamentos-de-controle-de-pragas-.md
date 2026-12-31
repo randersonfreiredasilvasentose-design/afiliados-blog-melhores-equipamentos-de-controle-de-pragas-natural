@@ -8,6 +8,7 @@ tags:
   - "equipamentos naturais"
   - "inseticida"
   - "prevenção"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Guia definitivo para escolher os melhores equipamentos de controle natural de pragas. Neste artigo, vamos explorar as opções mais bem avaliadas do mercado que oferecem o melhor custo-benefício.

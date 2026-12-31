@@ -7,6 +7,7 @@ tags:
   - "controle natural"
   - "pragas"
   - "saúde ambiental"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Melhore sua casa ou empresa com equipamentos avançados para controle natural de pragas. Descubra quais são as melhores opções disponíveis e como escolher o modelo certo para suas necessidades.

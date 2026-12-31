@@ -7,6 +7,7 @@ tags:
   - "controle natural de pragas"
   - "produtos anti-pragas"
   - "tratamento orgânico contra insetos"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Será Que os Melhores Equipamentos de Controle de Pragas Natural Comparativos Funcionam na Prática? Testamos!

@@ -7,6 +7,7 @@ tags:
   - "controle natural pragas"
   - "equipamentos anti-praga"
   - "prevenção praga"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Passo a passo para implementar Melhores Equipamentos de Controle de Pragas Natural problemas e soluções sem gastar muito

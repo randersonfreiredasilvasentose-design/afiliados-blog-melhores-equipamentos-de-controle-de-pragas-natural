@@ -8,6 +8,7 @@ tags:
   - "equipamentos naturais"
   - "praga stop"
   - "eco-repelente natural"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 ## Entendendo as Necessidades para Controle de Pragas Natural

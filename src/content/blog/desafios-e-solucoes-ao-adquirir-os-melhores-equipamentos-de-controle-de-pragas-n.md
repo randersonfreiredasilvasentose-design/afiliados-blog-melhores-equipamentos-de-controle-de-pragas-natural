@@ -9,6 +9,7 @@ tags:
   - "barras adesivas"
   - "lâmpadas UV"
   - "armadilhas atrativas"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Desvendando os Melhores Equipamentos para Controle Natural de Pragas

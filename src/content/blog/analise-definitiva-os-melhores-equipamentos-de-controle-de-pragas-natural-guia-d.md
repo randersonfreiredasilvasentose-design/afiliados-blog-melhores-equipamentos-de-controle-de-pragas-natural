@@ -7,6 +7,7 @@ tags:
   - "controle de pragas naturais"
   - "armadilhas físicas"
   - "equipamentos eletrostáticos"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 ## Introdução ao Controle Natural de Pragas

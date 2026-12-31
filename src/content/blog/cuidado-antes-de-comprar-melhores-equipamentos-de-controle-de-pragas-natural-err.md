@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/35702439/pexels-photo-35702439.jpeg
 tags:
   - "controle natural de pragas"
   - "equipamentos antipraga naturais"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Melhores equipamentos para controle natural de pragas: evite erros e escolha o modelo perfeito

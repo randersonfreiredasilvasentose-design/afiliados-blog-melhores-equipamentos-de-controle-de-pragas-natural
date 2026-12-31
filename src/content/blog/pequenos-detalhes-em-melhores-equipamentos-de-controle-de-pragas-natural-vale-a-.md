@@ -7,6 +7,7 @@ tags:
   - "controle natural de pragas"
   - "equipamentos antipragas naturais"
   - "dicas para escolher o melhor produto"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Pequenos Detalhes em Melhores Equipamentos de Controle de Pragas Natural Vale a Pena Que Fazem Toda a Diferença no Uso

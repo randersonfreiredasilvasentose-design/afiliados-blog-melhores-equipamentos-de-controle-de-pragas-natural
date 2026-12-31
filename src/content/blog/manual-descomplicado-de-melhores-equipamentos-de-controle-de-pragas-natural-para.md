@@ -7,6 +7,7 @@ tags:
   - "controle de pragas natural"
   - "eco-friendly"
   - "sustentabilidade"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Melhore sua casa com equipamentos ecológicos para controlar pragas sem precisar de produtos químicos. Descubra o melhor caminho entre opções econômicas e premium que garantem eficiência natural em um ambiente seguro para a família.

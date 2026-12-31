@@ -7,6 +7,7 @@ tags:
   - "controle natural das pragas"
   - "equipamento anti-pragas"
   - "produtos ecológicos"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Melhorar o controle das pragas na sua propriedade ou empresa pode parecer uma tarefa complicada e desafiadora. No entanto, com a escolha certa de equipamentos e estratégias naturais, você não só protegerá seu espaço do dano causado por insetos indesejados como também garantirá um ambiente saudável para todos os que nele circulam.

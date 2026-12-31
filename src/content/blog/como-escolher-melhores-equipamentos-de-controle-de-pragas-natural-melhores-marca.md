@@ -7,6 +7,7 @@ tags:
   - "controle de pragas natural"
   - "equipamentos antipraga"
   - "saúde e segurança ambiental"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Escolher os melhores equipamentos para controle natural de pragas pode ser um desafio. É fácil se perder em meio a uma infinidade de opções e acabar comprando algo que não atende às suas necessidades ou ultrapassa o seu orçamento. Mas, com as informações certas, você pode encontrar soluções eficazes que preservem sua saúde e o ambiente ao mesmo tempo.

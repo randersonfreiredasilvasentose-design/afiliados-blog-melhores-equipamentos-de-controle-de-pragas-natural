@@ -8,6 +8,7 @@ tags:
   - "equipamentos anti-pragas"
   - "trampolim stickup outdoor"
   - "spray naturabio"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Melhorar o controle das pragas em casa sem utilizar produtos químicos pode ser uma tarefa complexa e desafiadora. Afinal, existem diversos métodos e equipamentos disponíveis no mercado com propósitos parecidos, mas que variam muito de um ao outro tanto na eficácia quanto nos custos envolvidos.

@@ -7,6 +7,7 @@ tags:
   - "guia"
   - "pratico"
   - "instalacao"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Guia Prático de Instalação dos Melhores Equipamentos de Controle de Pragas Natural

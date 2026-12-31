@@ -7,6 +7,7 @@ tags:
   - "controle de pragas"
   - "equipamentos naturais"
   - "trampas insetos"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Erros Críticos que você comete ao escolher os Melhores Equipamentos de Controle de Pragas Natural comparativos

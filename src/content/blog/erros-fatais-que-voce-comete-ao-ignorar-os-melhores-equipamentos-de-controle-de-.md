@@ -7,6 +7,7 @@ tags:
   - "controle de pragas"
   - "equipamentos naturais"
   - "sustentabilidade doméstica"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Erros Fatais que Você Comete ao Ignorar os Melhores Equipamentos de Controle de Pragas Natural Comparativos

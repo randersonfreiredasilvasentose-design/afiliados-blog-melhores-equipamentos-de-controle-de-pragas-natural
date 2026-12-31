@@ -9,6 +9,7 @@ tags:
   - "Baratas"
   - "Cupins"
   - "Roedores"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Muitos brasileiros enfrentam o desafio diário de combater pragas urbanas como cupins, baratas e roedores. No entanto, nem sempre é fácil determinar quais são as melhores opções para controlar esses problemas sem prejudicar a saúde ou o meio ambiente. Neste artigo, vamos discutir os mitos e verdades sobre equipamentos de controle de pragas naturais.

@@ -8,6 +8,7 @@ tags:
   - "Tecnologia em Controle de Pragas"
   - "Produtos Orgânicos"
   - "Sustentabilidade"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Inovações tecnológicas integradas aos Melhores Equipamentos de Controle de Pragas: problemas e soluções modernos

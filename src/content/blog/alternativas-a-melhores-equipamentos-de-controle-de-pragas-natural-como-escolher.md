@@ -7,6 +7,7 @@ tags:
   - "controle de pragas"
   - "soluções naturais para controles de pragas"
   - "equipamentos contra pragas"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Controle natural de pragas é uma das maneiras mais ecológicas e eficazes de manter sua casa livre desses intrusos indesejados. Se você está procurando por alternativas econômicas que surpreendem em relação a equipamentos tradicionais, este artigo vai ajudá-lo na escolha do produto certo para seus problemas específicos com pragas.

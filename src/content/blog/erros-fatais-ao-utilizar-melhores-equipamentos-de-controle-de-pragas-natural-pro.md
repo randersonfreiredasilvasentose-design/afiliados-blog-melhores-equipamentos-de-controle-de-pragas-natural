@@ -7,6 +7,7 @@ tags:
   - "controle de pragas"
   - "equipamentos naturais"
   - "fumigantes aromáticos"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Erros fatais ao utilizar Melhores Equipamentos de Controle de Pragas Natural problemas e soluções em ambientes internos

@@ -7,6 +7,7 @@ tags:
   - "controle natural de pragas"
   - "equipamentos antipraga"
   - "saúde ambiental"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Estratégias avançadas para extração máxima dos Melhores Equipamentos de Controle de Pragas Naturais – Guia de Compra

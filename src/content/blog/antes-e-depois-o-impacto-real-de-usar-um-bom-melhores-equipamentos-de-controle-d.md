@@ -7,6 +7,7 @@ tags:
   - "controle natural pragas"
   - "equipamentos anti-pragas"
   - "saúde ambiental"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 ## Entendendo o Impacto dos Equipamentos Naturais no Controle de Pragas

@@ -7,6 +7,7 @@ tags:
   - "controle de pragas"
   - "produtos naturais"
   - "manutenção residencial"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Desvendar os Melhores Equipamentos de Controle de Pragas Natural em Minutos

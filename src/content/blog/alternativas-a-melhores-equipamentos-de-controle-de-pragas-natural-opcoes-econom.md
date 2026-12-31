@@ -7,6 +7,7 @@ tags:
   - "Controle de Pragas Naturais"
   - "Equipamentos para Controle de Pragas"
   - "Prevenção de Pragas Sustentável"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Alternativas Ecológicas para Controle de Pragas em Casa

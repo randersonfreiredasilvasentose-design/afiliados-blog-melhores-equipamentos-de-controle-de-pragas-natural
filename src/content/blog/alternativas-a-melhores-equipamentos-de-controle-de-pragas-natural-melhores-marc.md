@@ -7,6 +7,7 @@ tags:
   - "controle natural de pragas"
   - "equipamentos antipraga"
   - "produtos naturais"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Alternativas ao Controle de Pragas Natural: Marca e Produtos Que Surpreendem

@@ -7,6 +7,7 @@ tags:
   - "controle natural de pragas"
   - "ecologia doméstica"
   - "sustentabilidade ambiental"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 ## Entendendo a Importância do Controle Ecológico

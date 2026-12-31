@@ -7,6 +7,7 @@ tags:
   - "controle de pragas naturalmente"
   - "equipamentos alternativos"
   - "opções econômicas"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Alternativas aos Equipamentos de Controle de Pragas Tradicionais: Opções Econômicas que Surpreendem

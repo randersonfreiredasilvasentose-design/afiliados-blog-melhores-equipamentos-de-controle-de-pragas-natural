@@ -7,6 +7,7 @@ tags:
   - "controle-de-pragas-natural"
   - "sustentabilidade-ambiental"
   - "prevenção-infestação"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Optar por equipamentos eficazes e sustentáveis para o controle de pragas pode ser um desafio. Com tantos produtos no mercado prometendo resultados imediatos, é fácil se sentir confuso sobre quais soluções são realmente benéficas para a sua casa ou empresa sem prejudicar a saúde do meio ambiente e dos habitantes locais.

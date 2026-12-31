@@ -8,6 +8,7 @@ tags:
   - "equipamentos para controle de pragas"
   - "praga guard pg-10"
   - "ecoshield es-pro"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Pare de Perder Dinheiro Até Conhecer Estes Melhores Equipamentos de Controle de Pragas Natural Comparativos

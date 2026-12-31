@@ -8,6 +8,7 @@ tags:
   - "praga"
   - "equipamento"
   - "manutenção"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Erros Comuns que Reduzem a Vida Útil dos Melhores Equipamentos de Controle de Pragas Natural

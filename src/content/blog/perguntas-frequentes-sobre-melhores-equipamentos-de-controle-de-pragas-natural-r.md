@@ -7,6 +7,7 @@ tags:
   - "controle natural de pragas"
   - "equipamentos anti-praga"
   - "soluções sustentáveis"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Controle eficaz e natural das pragas é uma preocupação crescente para proprietários de residências, empresas de agricultura orgânica e até mesmo condomínios. Com o aumento da consciência sobre os perigos dos produtos químicos tóxicos no ambiente doméstico e na saúde humana, muitos estão buscando alternativas mais sustentáveis. No entanto, a variedade de opções disponíveis pode ser confusa para quem está iniciando nesse caminho.

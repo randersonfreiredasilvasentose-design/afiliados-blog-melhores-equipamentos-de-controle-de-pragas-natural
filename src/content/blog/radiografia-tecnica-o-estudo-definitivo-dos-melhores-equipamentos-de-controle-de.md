@@ -7,6 +7,7 @@ tags:
   - "controle natural de pragas"
   - "equipamentos antipraga"
   - "saúde residencial"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Um lar limpo e saudável é um desejo comum para todos nós. No entanto, os insetos indesejados podem ameaçar essa tranquilidade doméstica, tornando-se uma verdadeira dor de cabeça, especialmente quando se trata da saúde dos moradores da casa. Um controle eficaz de pragas não apenas protege a propriedade contra danos materiais, mas também minimiza os riscos à saúde e ao bem-estar geral das pessoas que vivem nela.

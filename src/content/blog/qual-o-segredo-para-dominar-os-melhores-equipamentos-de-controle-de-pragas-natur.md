@@ -7,6 +7,7 @@ tags:
   - "praga"
   - "controle natural"
   - "equipamentos eco-friendly"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Domine os Melhores Equipamentos para Controle Natural de Pragas

@@ -7,6 +7,7 @@ tags:
   - "controle natural de pragas"
   - "repelentes naturais"
   - "equipamentos sustentáveis"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Cuidado antes de comprar os melhores equipamentos de controle de pragas naturais

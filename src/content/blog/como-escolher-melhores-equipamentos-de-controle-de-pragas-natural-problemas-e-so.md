@@ -7,6 +7,7 @@ tags:
   - "controle de pragas natural"
   - "equipamentos anti-pragas"
   - "soluções ambientalmente sustentáveis"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Como escolher os Melhores Equipamentos de Controle de Pragas Natural sem Cair em Armadilhas de Marketing

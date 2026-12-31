@@ -7,6 +7,7 @@ tags:
   - "controle natural pragas"
   - "equipamentos de combate a pragas"
   - "soluções naturais contra insetos"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Para quem é indicado melhores equipamentos de controle de pragas natural? Descubra se serve para você

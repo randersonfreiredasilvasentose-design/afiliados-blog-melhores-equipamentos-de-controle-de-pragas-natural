@@ -7,6 +7,7 @@ tags:
   - "controlo natural de pragas"
   - "equipamentos antiparasitas"
   - "soluções ecológicas"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 ## Entendendo as Necessidades Antes da Compra

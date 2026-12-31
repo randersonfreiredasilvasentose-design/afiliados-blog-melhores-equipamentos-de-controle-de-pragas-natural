@@ -7,6 +7,7 @@ tags:
   - "controle de pragas natural"
   - "equipamentos ecologicamente corretos"
   - "soluções alternativas inseticidas"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Desvendando os Mitos por Trás dos Melhores Equipamentos de Controle de Pragas Natural - Um Guia Completo e Moderno para Seus Cuidados Ambientais

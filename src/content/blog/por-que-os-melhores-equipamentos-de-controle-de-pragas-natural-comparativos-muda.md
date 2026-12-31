@@ -7,6 +7,7 @@ tags:
   - "controle de pragas natural"
   - "equipamentos anti-pragas"
   - "soluções sustentáveis para jardim"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Por que os Melhores Equipamentos de Controle de Pragas Natural comparativos mudaram o mercado de infoprodutos?

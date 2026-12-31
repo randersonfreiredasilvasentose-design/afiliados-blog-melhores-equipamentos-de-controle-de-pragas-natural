@@ -7,6 +7,7 @@ tags:
   - "controle de pragas naturais"
   - "armadilha luminescente led x-trap 360º"
   - "repelente ultrassônico pesticide free"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Estratégias Avançadas Utilizando os Melhores Equipamentos de Controle de Pragas Naturais

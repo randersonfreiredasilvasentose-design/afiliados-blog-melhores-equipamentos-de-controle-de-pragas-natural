@@ -7,6 +7,7 @@ tags:
   - "Controle Natural de Pragas"
   - "Equipamentos Sustentáveis"
   - "Produtos Orgânicos"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Melhorias na higiene e qualidade ambiental são prioridades para muitos. No entanto, encontrar o equilíbrio entre a eficácia do controle de pragas e sustentabilidade pode ser um desafio. Este guia irá ajudar você a escolher os melhores equipamentos de controle natural de pragas disponíveis no mercado hoje.

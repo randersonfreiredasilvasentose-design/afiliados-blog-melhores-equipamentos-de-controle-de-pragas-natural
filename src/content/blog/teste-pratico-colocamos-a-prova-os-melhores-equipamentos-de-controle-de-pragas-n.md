@@ -7,6 +7,7 @@ tags:
   - "controle de pragas"
   - "produtos naturais"
   - "saúde ambiental"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Descubra os Melhores Equipamentos de Controle de Pragas Naturais do Mercado e Escolha o que Combina com as Suas Necessidades

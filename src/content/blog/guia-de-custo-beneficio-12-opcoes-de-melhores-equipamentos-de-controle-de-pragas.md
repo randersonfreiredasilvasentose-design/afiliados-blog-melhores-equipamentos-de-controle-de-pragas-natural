@@ -7,6 +7,7 @@ tags:
   - "controle natural de pragas"
   - "inseticida natural"
   - "isca para roedores"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Melhorar o ambiente doméstico ou empresarial através do controle eficaz de pragas é uma necessidade crescente na atualidade. No entanto, a busca por opções naturais e sustentáveis tornou-se um fator crucial para muitos consumidores preocupados com saúde e meio ambiente. Afinal, os produtos químicos tradicionais podem causar danos à saúde humana e ao ecossistema local quando não utilizados corretamente.

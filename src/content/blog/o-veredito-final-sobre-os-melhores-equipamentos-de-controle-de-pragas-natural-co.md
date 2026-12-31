@@ -7,6 +7,7 @@ tags:
   - "controle natural de pragas"
   - "equipamentos de controle de pragas"
   - "soluções sustentáveis"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 ## Entendendo a Importância dos Equipamentos de Controle de Pragas Natural

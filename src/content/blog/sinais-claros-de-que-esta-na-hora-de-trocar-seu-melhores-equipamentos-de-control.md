@@ -7,6 +7,7 @@ tags:
   - "controle de pragas"
   - "equipamentos anti-pragas"
   - "manutenção residencial"
+affiliateLink: "https://go.hotmart.com/S109317655G?src=app"
 ---
 
 Melhores Equipamentos de Controle de Pragas: Sinais Claros que Está na Hora de Trocar
